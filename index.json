@@ -42,7 +42,9 @@
       "updatedAt": "2026-12-14T23:25:42.174Z",
       "commentId": 7717110131,
       "needsResume": false,
-      "decidedAt": "2026-12-14T23:25:42.174Z"
+      "decidedAt": "2026-12-14T23:25:42.174Z",
+      "githubAuthorId": 133696369,
+      "failureKind": "checker-limit"
     },
     {
       "id": "pr-1728-ea8bf77b4358-86ccdd04f39e",
@@ -64,7 +66,9 @@
       "updatedAt": "2026-12-14T23:19:11.304Z",
       "commentId": 7683982026,
       "needsResume": false,
-      "decidedAt": "2026-12-14T23:19:11.304Z"
+      "decidedAt": "2026-12-14T23:19:11.304Z",
+      "githubAuthorId": 133696369,
+      "failureKind": "intake-target"
     },
     {
       "id": "pr-1709-0e69a634057d-7a7175de232e",
@@ -86,7 +90,9 @@
       "updatedAt": "2026-12-14T23:18:30.372Z",
       "commentId": 7712322841,
       "needsResume": false,
-      "decidedAt": "2026-12-14T23:18:30.372Z"
+      "decidedAt": "2026-12-14T23:18:30.372Z",
+      "githubAuthorId": 279905927,
+      "failureKind": "intake-target"
     },
     {
       "id": "pr-2264-75974dad81c1-134397c08bd5",
@@ -108,7 +114,9 @@
       "updatedAt": "2026-12-14T23:17:47.535Z",
       "commentId": 7712310406,
       "needsResume": false,
-      "decidedAt": "2026-12-14T23:17:47.535Z"
+      "decidedAt": "2026-12-14T23:17:47.535Z",
+      "githubAuthorId": 280230258,
+      "failureKind": "intake-target"
     },
     {
       "id": "pr-1507-0b706bf1cd2d-6fea10d2ccbb",
