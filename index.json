@@ -13,13 +13,15 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exactly when leanVM additive NTT codebooks determine every active twiddle row up to translation",
-      "status": "verifying",
+      "status": "submitted",
       "points": "0",
       "impact": null,
-      "dependencies": [],
+      "dependencies": [
+        "pr-964-8f0e26e13250-dbcf69b005cb"
+      ],
       "report": "reports/pr-1470-d7e352de902f-c3fcacdf957b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49534661855",
-      "updatedAt": "2026-12-15T13:50:36.020Z",
+      "updatedAt": "2026-12-15T13:50:41.179Z",
       "commentId": 7678277194,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T18:52:26Z",
