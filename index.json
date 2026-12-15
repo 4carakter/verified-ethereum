@@ -1,6 +1,82 @@
 {
   "entries": [
     {
+      "id": "pr-1368-8352ea9cbd4a-ba279d3ab497",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1368,
+      "head": "8352ea9cbd4afe317b7bcfca985c52592d691f79",
+      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "b74fe5c1454dfd63050b40d5a04358626f3e1f57",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM Rust witness build: split_stack tiles on placements_of, and the committed vector q is the pinned honest stack cut at its data lanes; columns() = W.cols",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2041",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2041",
+        "problem": "verified-ethereum",
+        "returned_points": "81",
+        "total_award_budgets": "241950",
+        "total_awarded": "240425",
+        "total_impact_points": "7378",
+        "total_initial_points": "233047",
+        "total_note_points": "11700",
+        "total_reserved_points": "1525",
+        "total_returned_points": "40427",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1368-8352ea9cbd4a-ba279d3ab497",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1128-761d8c6ccb68-3bd1e42f7ede",
+            "points": "62",
+            "reason_excerpt": "Substantive implementation-specific reuse: the downstream proof applies the placement correspondence to W.layout, identifying the committed columns and their Rust offsets and sizes with pinned layout placements. These definitions and lemmas connect the actual allocation list to the stack-build theorem, avoiding a second transcription and correctness proof. This is distinct from the earlier opening-claim result, not merely an import or artificial subdivision.",
+            "reason_hash": "3165d102e1d00346f662fd25b4f6a1eee5453e15ba432265c5807a8ba80297b3"
+          },
+          {
+            "band": 1,
+            "id": "pr-433-79a03c6700fb-164cf9152228",
+            "points": "31",
+            "reason_excerpt": "The bounded record establishes block containment and unique ownership of every word in the used prefix. The downstream proof applies these properties to establish successful sorted splitting, disjoint windows and cell ownership in the vector equality. This is concrete, useful reuse, but the partition mathematics is replaceable infrastructure rather than a new downstream discovery.",
+            "reason_hash": "48e17d77400b845f550355e1d95ddf38cf4d3644b1c2d53c9f886e496574fd2a"
+          }
+        ],
+        "reason": "Award three bands total, transferring 93 points from the existing 95-point reserve; return 2 points to the downstream contributor and leave the 380-point upfront payout unchanged. The column-size clause from the remaining eligible record is genuinely used, but its narrower infrastructure role does not justify displacing the stronger allocations within the global ceiling. The credited uses perform distinct mathematical roles; the evidence does not indicate circular attribution or duplicate credit for the same step. No recursive attribution is awarded."
+      },
+      "dependencies": [
+        "pr-1128-761d8c6ccb68-3bd1e42f7ede",
+        "pr-433-79a03c6700fb-164cf9152228",
+        "pr-518-f10ab0db0734-958bef09c5e1"
+      ],
+      "report": "reports/pr-1368-8352ea9cbd4a-ba279d3ab497.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
+      "updatedAt": "2026-12-15T07:29:37.724Z",
+      "commentId": 7726188790,
+      "githubAuthorId": 348353396,
+      "prCreatedAt": "2026-12-13T16:44:09Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:18:02.234Z"
+    },
+    {
       "id": "pr-1881-670fc02904fa-dc3351a3a2ae",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -93,82 +169,6 @@
       "failureKind": "proof-invalid",
       "needsResume": false,
       "decidedAt": "2026-12-15T07:23:16.974Z"
-    },
-    {
-      "id": "pr-1368-8352ea9cbd4a-ba279d3ab497",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1368,
-      "head": "8352ea9cbd4afe317b7bcfca985c52592d691f79",
-      "wallet": "0x61A20910667331e7507e2c3B7442816D82446601",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "b74fe5c1454dfd63050b40d5a04358626f3e1f57",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM Rust witness build: split_stack tiles on placements_of, and the committed vector q is the pinned honest stack cut at its data lanes; columns() = W.cols",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2041",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2041",
-        "problem": "verified-ethereum",
-        "returned_points": "81",
-        "total_award_budgets": "241950",
-        "total_awarded": "240425",
-        "total_impact_points": "7378",
-        "total_initial_points": "233047",
-        "total_note_points": "11700",
-        "total_reserved_points": "1525",
-        "total_returned_points": "40427",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1368-8352ea9cbd4a-ba279d3ab497",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-1128-761d8c6ccb68-3bd1e42f7ede",
-            "points": "62",
-            "reason_excerpt": "Substantive implementation-specific reuse: the downstream proof applies the placement correspondence to W.layout, identifying the committed columns and their Rust offsets and sizes with pinned layout placements. These definitions and lemmas connect the actual allocation list to the stack-build theorem, avoiding a second transcription and correctness proof. This is distinct from the earlier opening-claim result, not merely an import or artificial subdivision.",
-            "reason_hash": "3165d102e1d00346f662fd25b4f6a1eee5453e15ba432265c5807a8ba80297b3"
-          },
-          {
-            "band": 1,
-            "id": "pr-433-79a03c6700fb-164cf9152228",
-            "points": "31",
-            "reason_excerpt": "The bounded record establishes block containment and unique ownership of every word in the used prefix. The downstream proof applies these properties to establish successful sorted splitting, disjoint windows and cell ownership in the vector equality. This is concrete, useful reuse, but the partition mathematics is replaceable infrastructure rather than a new downstream discovery.",
-            "reason_hash": "48e17d77400b845f550355e1d95ddf38cf4d3644b1c2d53c9f886e496574fd2a"
-          }
-        ],
-        "reason": "Award three bands total, transferring 93 points from the existing 95-point reserve; return 2 points to the downstream contributor and leave the 380-point upfront payout unchanged. The column-size clause from the remaining eligible record is genuinely used, but its narrower infrastructure role does not justify displacing the stronger allocations within the global ceiling. The credited uses perform distinct mathematical roles; the evidence does not indicate circular attribution or duplicate credit for the same step. No recursive attribution is awarded."
-      },
-      "dependencies": [
-        "pr-1128-761d8c6ccb68-3bd1e42f7ede",
-        "pr-433-79a03c6700fb-164cf9152228",
-        "pr-518-f10ab0db0734-958bef09c5e1"
-      ],
-      "report": "reports/pr-1368-8352ea9cbd4a-ba279d3ab497.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T07:21:13.691Z",
-      "commentId": 7726188790,
-      "githubAuthorId": 348353396,
-      "prCreatedAt": "2026-12-13T16:44:09Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-15T07:18:02.234Z"
     },
     {
       "id": "pr-1889-f57de456252c-97aea8cd3ab9",
