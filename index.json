@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pr-1996-c8b09b534290-435ac1574b43",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1996,
+      "head": "c8b09b5342902490e376e8df9e858e5eeed51326",
+      "wallet": "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "leanVM's Rust table summands (cpu::airs batching by xi, Grouped::new sort and merge) are the pinned tableTermsOf, so the Rust table stage is tableFast",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-1271-8b11f421ad09-cdb188e800f1"
+      ],
+      "report": "reports/pr-1996-c8b09b534290-435ac1574b43.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
+      "updatedAt": "2026-12-15T17:47:03.925Z",
+      "commentId": 7693323244,
+      "githubAuthorId": 81772833,
+      "prCreatedAt": "2026-12-14T09:07:53Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-1995-7c5866799e49-4e99b203c467",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -118,33 +145,6 @@
       "failureKind": "proof-invalid",
       "needsResume": false,
       "decidedAt": "2026-12-15T17:43:31.146Z"
-    },
-    {
-      "id": "pr-1996-c8b09b534290-435ac1574b43",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1996,
-      "head": "c8b09b5342902490e376e8df9e858e5eeed51326",
-      "wallet": "0x215BF2d21A85010E3C2Fa20ca50E45dF476993CC",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "a99d000437f7d19db9a72cf04568a7ac3b302e84",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "leanVM's Rust table summands (cpu::airs batching by xi, Grouped::new sort and merge) are the pinned tableTermsOf, so the Rust table stage is tableFast",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-1271-8b11f421ad09-cdb188e800f1"
-      ],
-      "report": "reports/pr-1996-c8b09b534290-435ac1574b43.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
-      "updatedAt": "2026-12-15T17:42:40.590Z",
-      "commentId": 7693323244,
-      "githubAuthorId": 81772833,
-      "prCreatedAt": "2026-12-14T09:07:53Z",
-      "needsResume": true
     },
     {
       "id": "pr-2000-91e5bf5d2fe6-3b379bd369c0",
