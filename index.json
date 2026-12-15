@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM forsTreeIndex partitions FORS addresses into 24 blocks: div recovers tree, mod recovers node",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2236-b69f53ff504e-bd52bb8d5d96.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49416490169",
-      "updatedAt": "2026-12-15T01:39:00.136Z",
+      "updatedAt": "2026-12-15T01:39:04.334Z",
       "commentId": 7701803281,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-15T01:39:04.334Z"
     },
     {
       "id": "pr-1512-10256dd8f470-39cc0adf1463",
