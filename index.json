@@ -13,8 +13,13 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust witness build: split_stack tiles on placements_of, and the committed vector q is the pinned honest stack cut at its data lanes; columns() = W.cols",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "380",
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-1128-761d8c6ccb68-3bd1e42f7ede",
@@ -23,11 +28,12 @@
       ],
       "report": "reports/pr-1368-8352ea9cbd4a-ba279d3ab497.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T07:17:57.844Z",
+      "updatedAt": "2026-12-15T07:18:02.234Z",
       "commentId": 7726188790,
       "githubAuthorId": 348353396,
       "prCreatedAt": "2026-12-13T16:44:09Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:18:02.234Z"
     },
     {
       "id": "pr-1889-f57de456252c-97aea8cd3ab9",
