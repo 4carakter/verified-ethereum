@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM extractorComputedBy exact acceptance taxonomy: size-run-cost-decode iff, first-failure dichotomy, announced budget (0 hypotheses)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2086-99636af9b585-29d9da0322e3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
-      "updatedAt": "2026-12-15T19:39:49.931Z",
+      "updatedAt": "2026-12-15T19:39:55.243Z",
       "commentId": 7696756715,
       "githubAuthorId": 279907463,
       "prCreatedAt": "2026-12-14T10:43:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T19:39:55.243Z"
     },
     {
       "id": "pr-2090-0a63280bbbf0-d1fbc0a980ac",
