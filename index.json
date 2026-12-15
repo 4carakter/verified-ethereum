@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM hash-signature sequenceFin exact: entrywise Id correctness, pure sequencing, injectivity (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1591-2a3529bcbb95-951c9f0a6323.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T06:10:08.472Z",
+      "updatedAt": "2026-12-15T06:10:13.237Z",
       "commentId": 7725173090,
       "githubAuthorId": 64903752,
       "prCreatedAt": "2026-12-13T21:04:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T06:10:13.237Z"
     },
     {
       "id": "pr-1817-099528326769-b5587565f01d",
