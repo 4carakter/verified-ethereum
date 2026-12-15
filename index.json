@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1576-c698e5e88488-9ca40361e905",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-794-f978aa4e3744-98f0fc1eb546",
+            "points": "21",
+            "reason_excerpt": "The downstream proof body uses PowersConformance.result in the private lemma dot_eq. That lemma rewrites the executable `powers x c` as `List.ofFn (fun i => x ^ i)`, using the length and indexed-entry clauses with acc = 1. Without this step the glueLevel bridge to the pinned verifier would not go through, so the use is real and not citation-only. It is routine infrastructure, though. The statement only fixes the ordering and normalization of a geometric-power list, and the downstream author could replace it with a short direct unfolding of the definition. The mathematical content of the downst",
+            "reason_hash": "bd67623feda7190351ac77ef30a89e7434e3b6e5ef1bfe5e202f9963ba7a5169"
+          }
+        ],
+        "reason": "Only one dependency is eligible, and its proof-body use is verified. The use is a genuine but replaceable known-infrastructure lemma that connects the executable powers list to the algebraic monomials. That fits band 1 and not band 2 or 3. The remaining reserve is not spent, and the unallocated part returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-794-f978aa4e3744-98f0fc1eb546"
       ],
       "report": "reports/pr-1576-c698e5e88488-9ca40361e905.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T02:19:48.433Z",
+      "updatedAt": "2026-12-15T02:19:53.747Z",
       "commentId": 7680367852,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T20:44:32Z",
