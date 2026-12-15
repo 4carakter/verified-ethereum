@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "From leanVM verifyWith acceptance to shared Merkle path suffixes and row equations at terminal WHIR queries",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1806-58c3d0ac9165-e38acf2add60.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49632137180",
-      "updatedAt": "2026-12-15T21:32:53.510Z",
+      "updatedAt": "2026-12-15T21:32:58.029Z",
       "commentId": 7724108137,
       "githubAuthorId": 69322289,
       "prCreatedAt": "2026-12-14T03:05:57Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T21:32:58.029Z"
     },
     {
       "id": "pr-2149-50c4a7a0cb74-ee39d4e750f6",
