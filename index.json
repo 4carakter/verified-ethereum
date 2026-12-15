@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM IsInK is exact: base-field membership, unique ofK representative and subfield closure",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1973-cc39886a7d25-25abb66347e8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
-      "updatedAt": "2026-12-15T17:29:37.665Z",
+      "updatedAt": "2026-12-15T17:29:42.077Z",
       "commentId": 7692703032,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T08:44:14Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T17:29:42.077Z"
     },
     {
       "id": "pr-1962-f278d7d400ad-acec19fe2e56",
