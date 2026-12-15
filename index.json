@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM subspace rows are unit-triangular: unconditional normalizers, exact support, nonzero xmulConsts, and prover-verifier table correspondence",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1819-50cc47f77fcc-753db7270d46.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T05:47:03.932Z",
+      "updatedAt": "2026-12-15T05:47:08.171Z",
       "commentId": 7686548800,
       "githubAuthorId": 195306571,
       "prCreatedAt": "2026-12-14T03:25:05Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T05:47:08.171Z"
     },
     {
       "id": "pr-1822-d4282d35ee7f-fcd18bc7d7c5",
