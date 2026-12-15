@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM sumcheckRoundPolynomial exact: interpolation dichotomy, paired-challenge agreement locus, endpoint non-determination, affine frontier",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2145-796f92363038-38c3c34a18d4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49632137180",
-      "updatedAt": "2026-12-15T20:58:21.164Z",
+      "updatedAt": "2026-12-15T20:58:26.469Z",
       "commentId": 7704178301,
       "githubAuthorId": 280403592,
       "prCreatedAt": "2026-12-14T12:12:16Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T20:58:26.469Z"
     },
     {
       "id": "pr-2040-be59a361269d-263e3d1d2467",
