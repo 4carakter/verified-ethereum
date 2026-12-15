@@ -1,6 +1,73 @@
 {
   "entries": [
     {
+      "id": "pr-1516-b6d8849c81eb-1e87c6694dab",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1516,
+      "head": "b6d8849c81ebcf12d735f651701f8da53ff2603d",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact cancellation counts for the terminal weights of leanVM table sumcheck",
+      "status": "credited",
+      "points": "380",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "2318",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "2318",
+        "problem": "verified-ethereum",
+        "returned_points": "238",
+        "total_award_budgets": "244100",
+        "total_awarded": "242575",
+        "total_impact_points": "7471",
+        "total_initial_points": "235104",
+        "total_note_points": "11700",
+        "total_reserved_points": "1525",
+        "total_returned_points": "40764",
+        "transferable": false
+      },
+      "awardBudget": "475",
+      "initialPaid": "380",
+      "impactReserve": "95",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1516-b6d8849c81eb-1e87c6694dab",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-577-15161b8bc6d6-98aa63c9c82e",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the exact active-mask enumeration, not merely an import or citation. The eligible record states that it gives “the exact number of challenge vectors x realizing [l, u] as the coordinate product.” The downstream proof applies the count clause directly to establish Fintype.card (A e l u) = mass, then substitutes this equality into its terminal-distribution identity. This supplies the explicit normalization, including boundary exclusions and impossible masks. Replacing it would require re-establishing that specialized enumeration, rather than using routine generic infrastruct",
+            "reason_hash": "a6e2dcb7219edba4ac02866e2a0180338ca8d1c2953cd7f626b6a2cf15e38f6c"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The earlier mask enumeration and the downstream cancellation recurrence have distinct mathematical roles, with no demonstrated artificial splitting, circular attribution, or duplicate allocation. The downstream proof independently develops the exchange argument and distribution recurrence, so the demonstrated dependency impact supports band2 rather than band3. The existing 380-point upfront payout remains unchanged, and the fixed 475-point total budget is preser"
+      },
+      "dependencies": [
+        "pr-577-15161b8bc6d6-98aa63c9c82e"
+      ],
+      "report": "reports/pr-1516-b6d8849c81eb-1e87c6694dab.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
+      "updatedAt": "2026-12-15T10:21:23.944Z",
+      "commentId": 7678943111,
+      "githubAuthorId": 57105473,
+      "prCreatedAt": "2026-12-13T19:29:50Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T09:59:28.155Z"
+    },
+    {
       "id": "pr-1534-4151170b4ffb-c5e2e8848f9a",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -191,73 +258,6 @@
       "failureKind": "checker-limit",
       "needsResume": false,
       "decidedAt": "2026-12-15T10:01:52.130Z"
-    },
-    {
-      "id": "pr-1516-b6d8849c81eb-1e87c6694dab",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1516,
-      "head": "b6d8849c81ebcf12d735f651701f8da53ff2603d",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact cancellation counts for the terminal weights of leanVM table sumcheck",
-      "status": "credited",
-      "points": "380",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "2318",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "2318",
-        "problem": "verified-ethereum",
-        "returned_points": "238",
-        "total_award_budgets": "244100",
-        "total_awarded": "242575",
-        "total_impact_points": "7471",
-        "total_initial_points": "235104",
-        "total_note_points": "11700",
-        "total_reserved_points": "1525",
-        "total_returned_points": "40764",
-        "transferable": false
-      },
-      "awardBudget": "475",
-      "initialPaid": "380",
-      "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1516-b6d8849c81eb-1e87c6694dab",
-        "status": "provisional",
-        "budget": 95,
-        "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 2,
-            "id": "pr-577-15161b8bc6d6-98aa63c9c82e",
-            "points": "62",
-            "reason_excerpt": "Substantive reuse of the exact active-mask enumeration, not merely an import or citation. The eligible record states that it gives “the exact number of challenge vectors x realizing [l, u] as the coordinate product.” The downstream proof applies the count clause directly to establish Fintype.card (A e l u) = mass, then substitutes this equality into its terminal-distribution identity. This supplies the explicit normalization, including boundary exclusions and impossible masks. Replacing it would require re-establishing that specialized enumeration, rather than using routine generic infrastruct",
-            "reason_hash": "a6e2dcb7219edba4ac02866e2a0180338ca8d1c2953cd7f626b6a2cf15e38f6c"
-          }
-        ],
-        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The earlier mask enumeration and the downstream cancellation recurrence have distinct mathematical roles, with no demonstrated artificial splitting, circular attribution, or duplicate allocation. The downstream proof independently develops the exchange argument and distribution recurrence, so the demonstrated dependency impact supports band2 rather than band3. The existing 380-point upfront payout remains unchanged, and the fixed 475-point total budget is preser"
-      },
-      "dependencies": [
-        "pr-577-15161b8bc6d6-98aa63c9c82e"
-      ],
-      "report": "reports/pr-1516-b6d8849c81eb-1e87c6694dab.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
-      "updatedAt": "2026-12-15T10:01:06.787Z",
-      "commentId": 7678943111,
-      "githubAuthorId": 57105473,
-      "prCreatedAt": "2026-12-13T19:29:50Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-15T09:59:28.155Z"
     },
     {
       "id": "pr-1518-368ab7a33a14-57e9c32aebab",
