@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM lazy-permutation lookups are exact: recorded-edge membership, absence iff, newest-edge shadowing, nodup recovery",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1758-5188a6972480-a1e96c4c6c63.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49465022814",
-      "updatedAt": "2026-12-15T07:46:39.780Z",
+      "updatedAt": "2026-12-15T07:46:43.918Z",
       "commentId": 7726085997,
       "githubAuthorId": 207754069,
       "prCreatedAt": "2026-12-14T01:51:44Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:46:43.918Z"
     },
     {
       "id": "pr-1896-1ab24aeba406-7d46815f76b3",
