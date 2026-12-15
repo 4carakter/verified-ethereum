@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM additive NTT encoder exact minimum distance 2^(kappa+R)-2^kappa+1, sharp and pairwise (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1658-6364b59d08dd-88a1701a93c3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T02:57:27.091Z",
+      "updatedAt": "2026-12-15T02:57:31.160Z",
       "commentId": 7681834901,
       "githubAuthorId": 335178093,
       "prCreatedAt": "2026-12-13T22:38:43Z",
