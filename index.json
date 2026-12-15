@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WHIR/leanPCS char-2 subspace vanishing polynomial over LeanVM.Parameters.K: shift, linearity, derivative, and recursive folding",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1454-864a90dfe1f2-783a26569fff.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T01:59:25.855Z",
+      "updatedAt": "2026-12-15T01:59:30.029Z",
       "commentId": 7720251337,
       "githubAuthorId": 156280429,
       "prCreatedAt": "2026-12-13T18:34:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T01:59:30.029Z"
     },
     {
       "id": "pr-1539-54a0548408ba-1e13edaf38af",
