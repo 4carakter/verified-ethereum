@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "CompPoly equality kernel eqTilde: symmetry, partition of unity over the hypercube, and vertex delta",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1801-9db13c24827f-16edd2b5ccf0.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49534661855",
-      "updatedAt": "2026-12-15T15:19:57.182Z",
+      "updatedAt": "2026-12-15T15:20:02.383Z",
       "commentId": 7686132898,
       "githubAuthorId": 280220303,
       "prCreatedAt": "2026-12-14T03:00:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T15:20:02.383Z"
     },
     {
       "id": "pr-1843-f1c367a5cd93-1c7e793b7058",
