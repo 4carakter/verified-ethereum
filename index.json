@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact binary cancellation census in leanVM WHIR non-final gluing, with unique tail completion and a 56-query specialization",
       "status": "credited",
-      "points": "260",
+      "points": "304",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "1894",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "44",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1576-c698e5e88488-9ca40361e905",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "21",
+        "returned_points": "44",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1576-c698e5e88488-9ca40361e905.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T02:35:48.216Z",
+      "updatedAt": "2026-12-15T02:35:54.739Z",
       "commentId": 7680367852,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T20:44:32Z",
