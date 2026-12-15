@@ -20,13 +20,30 @@
       "impactReserve": "30",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1763-d732b53f3bea-2663f302d7c9",
+        "status": "provisional",
+        "budget": 30,
+        "band_points": 10,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-879-c7a2bef35e20-623c022c835d",
+            "points": "10",
+            "reason_excerpt": "The downstream proof directly invokes this exact artifact's coefficient-scaling and coefficient-sum evaluation lemmas, then applies them to both levels of packRound's nested weighted sums. This is meaningful proof reuse, not merely an import or citation: it converts coefficient-list operations into the scalar sums needed for the pack-round evaluation identity. However, these are standard, replaceable polynomial-linearity facts; the earlier product-round theorem itself is not used. One infrastructure band is warranted, without discovery credit or separate awards for the two related lemmas.",
+            "reason_hash": "675b491bf03b3455c20b82b0784b76b68c09e2f4539faf3797fd0e4a4ec99f40"
+          }
+        ],
+        "reason": "Award 10 points from the existing 30-point attribution reserve. The evidence establishes useful infrastructure reuse, but not substantive impact beyond routine infrastructure sufficient for a higher band. The pack-specific chi identity, indexing arguments and endpoint laws remain downstream work. No circular attribution or duplicate allocation is evidenced; the related coefficient lemmas are assessed together rather than artificially split. The remaining 20 reserve points return to the downstream contributor, leaving the upfront 120-point payout and fixed 150-point total unchanged. No recursiv"
+      },
       "dependencies": [
         "pr-879-c7a2bef35e20-623c022c835d"
       ],
       "report": "reports/pr-1763-d732b53f3bea-2663f302d7c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T04:58:09.524Z",
+      "updatedAt": "2026-12-15T04:58:13.883Z",
       "commentId": 7685106501,
       "githubAuthorId": 192913874,
       "prCreatedAt": "2026-12-14T01:59:01Z",
