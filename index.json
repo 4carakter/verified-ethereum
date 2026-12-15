@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "CompPoly MLE fold layer is evaluation-consistent: folding the head variable then evaluating equals evaluating at the cons point",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1800-c8285fe04495-79d378de4da9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49534661855",
-      "updatedAt": "2026-12-15T14:51:52.447Z",
+      "updatedAt": "2026-12-15T14:51:58.519Z",
       "commentId": 7686116123,
       "githubAuthorId": 280220303,
       "prCreatedAt": "2026-12-14T03:00:37Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T14:51:58.519Z"
     },
     {
       "id": "pr-1833-d07ff0008f17-1114aa694ebd",
