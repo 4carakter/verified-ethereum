@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM packRound round polynomial evaluates to the eq-weighted chi sum (packRound, chiCoeffs)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-1763-d732b53f3bea-2663f302d7c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T04:48:42.783Z",
+      "updatedAt": "2026-12-15T04:48:48.126Z",
       "commentId": 7685106501,
       "githubAuthorId": 192913874,
       "prCreatedAt": "2026-12-14T01:59:01Z",
