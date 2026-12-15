@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "From leanVM verifyWith acceptance to the joint memory and bytecode counter equation",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1804-fb274388afe0-40e4751a8eea.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49632137180",
-      "updatedAt": "2026-12-15T22:33:57.730Z",
+      "updatedAt": "2026-12-15T22:34:01.834Z",
       "commentId": 7751294763,
       "githubAuthorId": 69322289,
       "prCreatedAt": "2026-12-14T03:05:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T22:34:01.834Z"
     },
     {
       "id": "pr-2161-20886cfaea17-f2f5a14b0209",
