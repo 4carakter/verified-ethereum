@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1516-b6d8849c81eb-1e87c6694dab",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-577-15161b8bc6d6-98aa63c9c82e",
+            "points": "62",
+            "reason_excerpt": "Substantive reuse of the exact active-mask enumeration, not merely an import or citation. The eligible record states that it gives “the exact number of challenge vectors x realizing [l, u] as the coordinate product.” The downstream proof applies the count clause directly to establish Fintype.card (A e l u) = mass, then substitutes this equality into its terminal-distribution identity. This supplies the explicit normalization, including boundary exclusions and impossible masks. Replacing it would require re-establishing that specialized enumeration, rather than using routine generic infrastruct",
+            "reason_hash": "a6e2dcb7219edba4ac02866e2a0180338ca8d1c2953cd7f626b6a2cf15e38f6c"
+          }
+        ],
+        "reason": "Award two bands, totaling 62 points from the existing 95-point reserve; return the remaining 33 points to the downstream contributor. The earlier mask enumeration and the downstream cancellation recurrence have distinct mathematical roles, with no demonstrated artificial splitting, circular attribution, or duplicate allocation. The downstream proof independently develops the exchange argument and distribution recurrence, so the demonstrated dependency impact supports band2 rather than band3. The existing 380-point upfront payout remains unchanged, and the fixed 475-point total budget is preser"
+      },
       "dependencies": [
         "pr-577-15161b8bc6d6-98aa63c9c82e"
       ],
       "report": "reports/pr-1516-b6d8849c81eb-1e87c6694dab.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
-      "updatedAt": "2026-12-15T10:00:56.977Z",
+      "updatedAt": "2026-12-15T10:01:01.229Z",
       "commentId": 7678943111,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T19:29:50Z",
