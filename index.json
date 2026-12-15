@@ -20,7 +20,31 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1368-8352ea9cbd4a-ba279d3ab497",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1128-761d8c6ccb68-3bd1e42f7ede",
+            "points": "62",
+            "reason_excerpt": "Substantive implementation-specific reuse: the downstream proof applies the placement correspondence to W.layout, identifying the committed columns and their Rust offsets and sizes with pinned layout placements. These definitions and lemmas connect the actual allocation list to the stack-build theorem, avoiding a second transcription and correctness proof. This is distinct from the earlier opening-claim result, not merely an import or artificial subdivision.",
+            "reason_hash": "3165d102e1d00346f662fd25b4f6a1eee5453e15ba432265c5807a8ba80297b3"
+          },
+          {
+            "band": 1,
+            "id": "pr-433-79a03c6700fb-164cf9152228",
+            "points": "31",
+            "reason_excerpt": "The bounded record establishes block containment and unique ownership of every word in the used prefix. The downstream proof applies these properties to establish successful sorted splitting, disjoint windows and cell ownership in the vector equality. This is concrete, useful reuse, but the partition mathematics is replaceable infrastructure rather than a new downstream discovery.",
+            "reason_hash": "48e17d77400b845f550355e1d95ddf38cf4d3644b1c2d53c9f886e496574fd2a"
+          }
+        ],
+        "reason": "Award three bands total, transferring 93 points from the existing 95-point reserve; return 2 points to the downstream contributor and leave the 380-point upfront payout unchanged. The column-size clause from the remaining eligible record is genuinely used, but its narrower infrastructure role does not justify displacing the stronger allocations within the global ceiling. The credited uses perform distinct mathematical roles; the evidence does not indicate circular attribution or duplicate credit for the same step. No recursive attribution is awarded."
+      },
       "dependencies": [
         "pr-1128-761d8c6ccb68-3bd1e42f7ede",
         "pr-433-79a03c6700fb-164cf9152228",
@@ -28,7 +52,7 @@
       ],
       "report": "reports/pr-1368-8352ea9cbd4a-ba279d3ab497.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T07:21:03.562Z",
+      "updatedAt": "2026-12-15T07:21:07.709Z",
       "commentId": 7726188790,
       "githubAuthorId": 348353396,
       "prCreatedAt": "2026-12-13T16:44:09Z",
