@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact WHIR terminal agreement when the source message can vary by row",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "10",
         "initial_points": "4438",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-2050-d0a0369194d2-f45714ced639",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-2050-d0a0369194d2-f45714ced639.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
-      "updatedAt": "2026-12-15T18:49:39.294Z",
+      "updatedAt": "2026-12-15T18:49:46.446Z",
       "commentId": 7694688131,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-14T09:59:36Z",
