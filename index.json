@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Rust prover: cpu::prove's whole call sequence is the pinned honestScript, and the Rust ProverState it drives returns LeanVM.Prover.prove's proof",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -23,7 +23,7 @@
       ],
       "report": "reports/pr-1916-ddc0e5357eda-e809f4205c4e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49543700752",
-      "updatedAt": "2026-12-15T16:25:41.640Z",
+      "updatedAt": "2026-12-15T16:25:47.111Z",
       "commentId": 7733281840,
       "githubAuthorId": 348353396,
       "prCreatedAt": "2026-12-14T07:16:58Z",
