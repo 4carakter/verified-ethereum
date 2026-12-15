@@ -1,6 +1,33 @@
 {
   "entries": [
     {
+      "id": "pr-1534-4151170b4ffb-c5e2e8848f9a",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1534,
+      "head": "4151170b4ffb1b91a9abe1577703829e51577f80",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Two independent leanVM GKR child errors at one shared point: first two joint support sizes and all extremizers",
+      "status": "submitted",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-542-90a6aa4842c4-3e040ce0f5d6"
+      ],
+      "report": "reports/pr-1534-4151170b4ffb-c5e2e8848f9a.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
+      "updatedAt": "2026-12-15T10:06:52.609Z",
+      "commentId": 7679366766,
+      "githubAuthorId": 57105473,
+      "prCreatedAt": "2026-12-13T19:58:07Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-1536-ee9d6276a962-99a26b3bc6c8",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -24,33 +51,6 @@
       "failureKind": "proof-invalid",
       "needsResume": false,
       "decidedAt": "2026-12-15T10:06:11.121Z"
-    },
-    {
-      "id": "pr-1534-4151170b4ffb-c5e2e8848f9a",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1534,
-      "head": "4151170b4ffb1b91a9abe1577703829e51577f80",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Two independent leanVM GKR child errors at one shared point: first two joint support sizes and all extremizers",
-      "status": "submitted",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-542-90a6aa4842c4-3e040ce0f5d6"
-      ],
-      "report": "reports/pr-1534-4151170b4ffb-c5e2e8848f9a.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
-      "updatedAt": "2026-12-15T10:06:10.199Z",
-      "commentId": 7679366766,
-      "githubAuthorId": 57105473,
-      "prCreatedAt": "2026-12-13T19:58:07Z",
-      "needsResume": true
     },
     {
       "id": "pr-1533-b78d07b5918a-f91cbe4a5452",
