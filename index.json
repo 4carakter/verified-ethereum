@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1422-ce980e7b1eb6-551de9d3f415",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-646-7723c5d95a97-99a585e95f12",
+            "points": "42",
+            "reason_excerpt": "The exact selector clause is applied twice in Cut.vertices, at cutoffs a and b, to establish that the executable paddingWeight difference has Boolean support precisely on [a,b), including b = 2^d. This is the implementation-specific bridge consumed by the downstream weight bound and extremizer classification, not merely a citation or import. Replacing it would require re-establishing the executable selector characterization. This supports substantive reuse beyond routine infrastructure, but not unusually strong band3 impact. No credit is assigned to the earlier artifact's unused periodicity an",
+            "reason_hash": "87f8624dd03913ea691b7fde726ac07624045cf903fcd6ab7209e1ca27994a3e"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor. The verified proof supplies concrete substantive use, with no demonstrated artificial splitting, circular attribution, or duplicate allocation. The new shared-point counting and carry classification remain downstream contributions, so the earlier artifact does not receive discovery credit for them. The upfront payout remains unchanged, with no extra issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-646-7723c5d95a97-99a585e95f12"
       ],
       "report": "reports/pr-1422-ce980e7b1eb6-551de9d3f415.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49524871411",
-      "updatedAt": "2026-12-15T12:35:17.397Z",
+      "updatedAt": "2026-12-15T12:35:22.237Z",
       "commentId": 7677541022,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T17:42:01Z",
