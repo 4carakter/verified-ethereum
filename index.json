@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Exact cancellation counts for the terminal weights of leanVM table sumcheck",
       "status": "credited",
-      "points": "380",
+      "points": "413",
       "walletTotalPoints": {
         "impact_points": "0",
         "initial_points": "2318",
@@ -35,15 +35,15 @@
       "awardBudget": "475",
       "initialPaid": "380",
       "impactReserve": "95",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "33",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-1516-b6d8849c81eb-1e87c6694dab",
-        "status": "provisional",
+        "status": "settled",
         "budget": 95,
         "band_points": 31,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "62",
+        "returned_points": "33",
         "allocations": [
           {
             "band": 2,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-1516-b6d8849c81eb-1e87c6694dab.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
-      "updatedAt": "2026-12-15T10:22:33.536Z",
+      "updatedAt": "2026-12-15T10:22:39.852Z",
       "commentId": 7678943111,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T19:29:50Z",
