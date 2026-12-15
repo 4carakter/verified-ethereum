@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM carryless is GF(2) polynomial multiplication: XOR-linear both arguments, shift laws, exact degree bound",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1839-1ee1830be194-694f3564ebaf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49543700752",
-      "updatedAt": "2026-12-15T16:37:10.491Z",
+      "updatedAt": "2026-12-15T16:37:15.375Z",
       "commentId": 7741754541,
       "githubAuthorId": 117040321,
       "prCreatedAt": "2026-12-14T03:55:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T16:37:15.375Z"
     },
     {
       "id": "pr-1910-a64439ef3a11-5839072e2577",
