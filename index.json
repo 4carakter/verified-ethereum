@@ -13,19 +13,25 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exactly which leanVM padding cutoffs are hardest to distinguish at a common field point",
-      "status": "provisional",
-      "points": "0",
+      "status": "credited",
+      "points": "260",
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
       "impact": null,
       "dependencies": [
         "pr-646-7723c5d95a97-99a585e95f12"
       ],
       "report": "reports/pr-1422-ce980e7b1eb6-551de9d3f415.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49524871411",
-      "updatedAt": "2026-12-15T12:32:40.775Z",
+      "updatedAt": "2026-12-15T12:32:44.896Z",
       "commentId": 7677541022,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T17:42:01Z",
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-15T12:32:44.896Z"
     },
     {
       "id": "pr-1389-bb645d49d2c8-da221cd65590",
