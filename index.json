@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM kernel word product mulN is a bounded commutative monoid on 64-bit words and powLoopN splits over exponent addition",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1680-2a7f573cf2c5-135ec7d58ba5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49534661855",
-      "updatedAt": "2026-12-15T13:09:04.626Z",
+      "updatedAt": "2026-12-15T13:09:10.292Z",
       "commentId": 7682620979,
       "githubAuthorId": 237936776,
       "prCreatedAt": "2026-12-13T23:29:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T13:09:10.292Z"
     },
     {
       "id": "pr-1294-20d7c13bb961-a5b475842177",
