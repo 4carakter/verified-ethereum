@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM witness rows exact: sizes 13/13/7/14/14/92, pc/fp head, rbc slots, JUMP inverse, KECCAK input/count segments, countReads append+sizes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1409-86b5022b5baf-68cc5391ccd9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49404642649",
-      "updatedAt": "2026-12-15T00:46:05.884Z",
+      "updatedAt": "2026-12-15T00:46:10.183Z",
       "commentId": 7718753630,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-15T00:46:10.183Z"
     },
     {
       "id": "pr-2390-81038296f337-e560f268bc0b",
