@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM word product contract: packN/spreadN round-trip, clmulN and mulN commutativity, bounds, zero and one laws",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1717-8fcc817f0391-7773125c006c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T04:22:25.816Z",
+      "updatedAt": "2026-12-15T04:22:30.907Z",
       "commentId": 7722895434,
       "githubAuthorId": 139599843,
       "prCreatedAt": "2026-12-14T00:27:58Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T04:22:30.907Z"
     },
     {
       "id": "pr-1755-8846faeb301e-7b8528fa1309",
