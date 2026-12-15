@@ -1,6 +1,73 @@
 {
   "entries": [
     {
+      "id": "pr-1576-c698e5e88488-9ca40361e905",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1576,
+      "head": "c698e5e884888e058cbc54de7b78cef8a0a3b2d5",
+      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "de3db17b1a7c90a209b51c4c22e8d7189bc479c6",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Exact binary cancellation census in leanVM WHIR non-final gluing, with unique tail completion and a 56-query specialization",
+      "status": "credited",
+      "points": "260",
+      "walletTotalPoints": {
+        "impact_points": "0",
+        "initial_points": "1894",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "0",
+        "points": "1894",
+        "problem": "verified-ethereum",
+        "returned_points": "194",
+        "total_award_budgets": "236725",
+        "total_awarded": "235230",
+        "total_impact_points": "7305",
+        "total_initial_points": "227925",
+        "total_note_points": "11700",
+        "total_reserved_points": "1495",
+        "total_returned_points": "39485",
+        "transferable": false
+      },
+      "awardBudget": "325",
+      "initialPaid": "260",
+      "impactReserve": "65",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-1576-c698e5e88488-9ca40361e905",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-794-f978aa4e3744-98f0fc1eb546",
+            "points": "21",
+            "reason_excerpt": "The downstream proof body uses PowersConformance.result in the private lemma dot_eq. That lemma rewrites the executable `powers x c` as `List.ofFn (fun i => x ^ i)`, using the length and indexed-entry clauses with acc = 1. Without this step the glueLevel bridge to the pinned verifier would not go through, so the use is real and not citation-only. It is routine infrastructure, though. The statement only fixes the ordering and normalization of a geometric-power list, and the downstream author could replace it with a short direct unfolding of the definition. The mathematical content of the downst",
+            "reason_hash": "bd67623feda7190351ac77ef30a89e7434e3b6e5ef1bfe5e202f9963ba7a5169"
+          }
+        ],
+        "reason": "Only one dependency is eligible, and its proof-body use is verified. The use is a genuine but replaceable known-infrastructure lemma that connects the executable powers list to the algebraic monomials. That fits band 1 and not band 2 or 3. The remaining reserve is not spent, and the unallocated part returns to the downstream contributor."
+      },
+      "dependencies": [
+        "pr-794-f978aa4e3744-98f0fc1eb546"
+      ],
+      "report": "reports/pr-1576-c698e5e88488-9ca40361e905.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
+      "updatedAt": "2026-12-15T02:34:40.583Z",
+      "commentId": 7680367852,
+      "githubAuthorId": 57105473,
+      "prCreatedAt": "2026-12-13T20:44:32Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T02:18:23.327Z"
+    },
+    {
       "id": "pr-1600-4834b9bbbc4f-1e963d69a404",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -350,73 +417,6 @@
       "failureKind": "jury-rejection",
       "needsResume": false,
       "decidedAt": "2026-12-15T02:21:57.933Z"
-    },
-    {
-      "id": "pr-1576-c698e5e88488-9ca40361e905",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 1576,
-      "head": "c698e5e884888e058cbc54de7b78cef8a0a3b2d5",
-      "wallet": "0xAbfc1b8Bd5dd1a9C3383cf60c9388f35558B9BAD",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "de3db17b1a7c90a209b51c4c22e8d7189bc479c6",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Exact binary cancellation census in leanVM WHIR non-final gluing, with unique tail completion and a 56-query specialization",
-      "status": "credited",
-      "points": "260",
-      "walletTotalPoints": {
-        "impact_points": "0",
-        "initial_points": "1894",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "0",
-        "points": "1894",
-        "problem": "verified-ethereum",
-        "returned_points": "194",
-        "total_award_budgets": "236725",
-        "total_awarded": "235230",
-        "total_impact_points": "7305",
-        "total_initial_points": "227925",
-        "total_note_points": "11700",
-        "total_reserved_points": "1495",
-        "total_returned_points": "39485",
-        "transferable": false
-      },
-      "awardBudget": "325",
-      "initialPaid": "260",
-      "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-1576-c698e5e88488-9ca40361e905",
-        "status": "provisional",
-        "budget": 65,
-        "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-794-f978aa4e3744-98f0fc1eb546",
-            "points": "21",
-            "reason_excerpt": "The downstream proof body uses PowersConformance.result in the private lemma dot_eq. That lemma rewrites the executable `powers x c` as `List.ofFn (fun i => x ^ i)`, using the length and indexed-entry clauses with acc = 1. Without this step the glueLevel bridge to the pinned verifier would not go through, so the use is real and not citation-only. It is routine infrastructure, though. The statement only fixes the ordering and normalization of a geometric-power list, and the downstream author could replace it with a short direct unfolding of the definition. The mathematical content of the downst",
-            "reason_hash": "bd67623feda7190351ac77ef30a89e7434e3b6e5ef1bfe5e202f9963ba7a5169"
-          }
-        ],
-        "reason": "Only one dependency is eligible, and its proof-body use is verified. The use is a genuine but replaceable known-infrastructure lemma that connects the executable powers list to the algebraic monomials. That fits band 1 and not band 2 or 3. The remaining reserve is not spent, and the unallocated part returns to the downstream contributor."
-      },
-      "dependencies": [
-        "pr-794-f978aa4e3744-98f0fc1eb546"
-      ],
-      "report": "reports/pr-1576-c698e5e88488-9ca40361e905.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T02:19:58.911Z",
-      "commentId": 7680367852,
-      "githubAuthorId": 57105473,
-      "prCreatedAt": "2026-12-13T20:44:32Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-15T02:18:23.327Z"
     },
     {
       "id": "pr-1589-11fb19dac1b8-d450e551fd75",
