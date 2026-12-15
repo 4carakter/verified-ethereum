@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Pohlig-Hellman base elements have exactly their specified orders: 3, 5, 17, 257, 641, 65537, 6700417",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2077-90d49515ce0c-f2d9c5adb6b7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
-      "updatedAt": "2026-12-15T18:54:17.959Z",
+      "updatedAt": "2026-12-15T18:54:22.803Z",
       "commentId": 7695828871,
       "githubAuthorId": 177095751,
       "prCreatedAt": "2026-12-14T10:33:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T18:54:22.803Z"
     },
     {
       "id": "pr-2078-500011c29d4a-8af26735ac30",
