@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS leafOfNat/forsLeafOfNat wrap exactly modulo 1024: residue value, identity below 1024, 1024-periodic, surjective",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1927-b7913057c65d-03154324fded.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49477593483",
-      "updatedAt": "2026-12-15T09:01:02.643Z",
+      "updatedAt": "2026-12-15T09:01:07.397Z",
       "commentId": 7691450110,
       "githubAuthorId": 34287625,
       "prCreatedAt": "2026-12-14T07:36:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T09:01:07.397Z"
     },
     {
       "id": "pr-1926-5803e93232e6-2d5ddb585ec6",
