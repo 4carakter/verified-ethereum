@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM WHIR grind budget sharp: 207 bits at stack log <=19, 387 at >=28, +60 per level, rate-free (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2492-c6e863b6731e-bb1f907e4c34.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49527239218",
-      "updatedAt": "2026-12-15T12:48:18.077Z",
+      "updatedAt": "2026-12-15T12:48:23.796Z",
       "commentId": 7724889190,
       "githubAuthorId": 346366625,
       "prCreatedAt": "2026-12-14T19:38:10Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T12:48:23.796Z"
     },
     {
       "id": "pr-1422-ce980e7b1eb6-551de9d3f415",
