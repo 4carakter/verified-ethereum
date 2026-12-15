@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM ringWeight exact recursion: cons step squares coordinates, empty coordinates sum coefficients, zero coefficients vanish",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1881-670fc02904fa-dc3351a3a2ae.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49441356555",
-      "updatedAt": "2026-12-15T07:29:18.640Z",
+      "updatedAt": "2026-12-15T07:29:23.075Z",
       "commentId": 7692436956,
       "githubAuthorId": 318450485,
       "prCreatedAt": "2026-12-14T06:14:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T07:29:23.075Z"
     },
     {
       "id": "pr-1894-d2bb82d2d1fd-2d32bbdfd86b",
