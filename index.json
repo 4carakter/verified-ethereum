@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM addTerm merge is exact: existing key keeps count and keys, new key appends once at the end",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1938-a3ceb0b38369-07d5c5fd8df5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49485564424",
-      "updatedAt": "2026-12-15T09:25:09.769Z",
+      "updatedAt": "2026-12-15T09:25:14.860Z",
       "commentId": 7691916194,
       "githubAuthorId": 198645867,
       "prCreatedAt": "2026-12-14T08:07:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T09:25:14.860Z"
     },
     {
       "id": "pr-2752-1d9a13871f39-b0f790b85c99",
