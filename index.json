@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1534-4151170b4ffb-c5e2e8848f9a",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-542-90a6aa4842c4-3e040ce0f5d6",
+            "points": "42",
+            "reason_excerpt": "Substantive reuse of the scalar support gap and its equality classification. The credited record states that minimum disagreement occurs exactly for a nonzero scalar multiple of a product of coordinate differences, and otherwise disagreement is at least q*(q-1)^(m-1). The downstream proof applies these conclusions to every nonzero projective linear combination against a zero table. Its direction count then forces two minimum-support directions, and the inherited product factorizations enable both joint-support equality classifications. Replacing this dependency would require reproving the scal",
+            "reason_hash": "2e26d685cb0ac54cf02f8d16f79f044fba286df9d259da58df59b7dd2e94419d"
+          }
+        ],
+        "reason": "Band2 is supported by the concrete proof chain from the scalar gap and rigidity to the downstream extremal-pencil classification. This is not citation-only use, circular attribution, or a duplicate award for the downstream projective count: that count and the overlap analysis address a distinct mathematical obstacle. The evidence supports substantial reuse but not unusually strong impact warranting band3. Allocate 42 points from the existing 65-point reserve; return the remaining 23 points to the downstream contributor. The upfront payout remains unchanged, with no additional issuance or recur"
+      },
       "dependencies": [
         "pr-542-90a6aa4842c4-3e040ce0f5d6"
       ],
       "report": "reports/pr-1534-4151170b4ffb-c5e2e8848f9a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49507830501",
-      "updatedAt": "2026-12-15T10:20:57.975Z",
+      "updatedAt": "2026-12-15T10:21:02.115Z",
       "commentId": 7679366766,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-13T19:58:07Z",
