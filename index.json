@@ -13,15 +13,16 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM sumE: empty sum is 0, singleton sums to its element, append splits",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1427-dbfd79a86104-2a634d04e092.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49413562980",
-      "updatedAt": "2026-12-15T01:00:15.608Z",
+      "updatedAt": "2026-12-15T01:00:19.570Z",
       "commentId": 7718905051,
-      "needsResume": true
+      "needsResume": true,
+      "decidedAt": "2026-12-15T01:00:19.570Z"
     },
     {
       "id": "pr-2391-2a3074bfa05e-ece1f20b60e6",
