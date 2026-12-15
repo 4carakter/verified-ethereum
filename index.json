@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2050-d0a0369194d2-f45714ced639",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "15",
+            "reason_excerpt": "The downstream proof uses result.2.1 from pr-499 in its proof body, twice. In `cap` it gives the pairwise agreement bound for each rival against the fixed target, which yields the union upper bound c(n-1). In `rival` it gives injectivity of evaluation on n sites, which the interpolation lower bound needs. This is real, verified use, and the pinned-evaluator distance bound is not trivially replaced. It is still a single imported pairwise lemma applied as infrastructure. The downstream result itself rates the upper bound as a union bound and the lower bound as standard interpolation and block pa",
+            "reason_hash": "6f29e1beb8e2e5d9a9b0797f33fae3dd148fa68876354a9525d488611a650230"
+          }
+        ],
+        "reason": "Only pr-499 is eligible. Its pairwise distance and injectivity lemma is used in both directions of the downstream proof, but as one imported lemma underlying a modest downstream result. One band of 15 points is allocated and the rest of the reserve returns to the downstream contributor."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-2050-d0a0369194d2-f45714ced639.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
-      "updatedAt": "2026-12-15T18:40:12.306Z",
+      "updatedAt": "2026-12-15T18:40:16.908Z",
       "commentId": 7694688131,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-14T09:59:36Z",
