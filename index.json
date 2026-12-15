@@ -1,6 +1,31 @@
 {
   "entries": [
     {
+      "id": "pr-1972-e31d3ad6811a-2c2351957959",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 1972,
+      "head": "e31d3ad6811a6701bc125d3658ada90a11761ee3",
+      "wallet": "0x423877B8ADd9E3893134552163e65889A60B3d52",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "4990e5ece1aba32062c71b1264b27c75ac70ccbf",
+      "title": "Submission PR #1972",
+      "status": "invalid",
+      "points": "0",
+      "impact": null,
+      "dependencies": [],
+      "report": "reports/pr-1972-e31d3ad6811a-2c2351957959.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49590117510",
+      "updatedAt": "2026-12-15T17:17:20.469Z",
+      "commentId": 7692710541,
+      "githubAuthorId": 355606379,
+      "prCreatedAt": "2026-12-14T08:43:56Z",
+      "failureKind": "checker-limit",
+      "needsResume": false,
+      "decidedAt": "2026-12-15T17:17:20.469Z"
+    },
+    {
       "id": "pr-1957-ad9877ae06ca-e66b3892e6b4",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
