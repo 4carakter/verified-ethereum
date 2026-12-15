@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-1658-6364b59d08dd-88a1701a93c3",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-1161-d391d6bdd64e-0b42f17a6abb",
+            "points": "42",
+            "reason_excerpt": "The bounded dependency excerpt establishes the pinned encoder's output size and pointwise equality with novelEval. Verified proof-body reuse supplies the essential bridge from the actual NTT implementation to polynomial evaluation, allowing the downstream root-count and sharpness arguments to establish distance for that encoder. Replacing this bridge would require reconstructing the specialized encoder-correctness argument, not merely substituting routine infrastructure. This supports substantive reuse, without awarding discovery credit for known Reed–Solomon mathematics.",
+            "reason_hash": "c94eb5a62b13124ba4846062d20a453c725101ec9530be89354aef0a8ef750f8"
+          }
+        ],
+        "reason": "Award two bands, totaling 42 points from the existing 65-point reserve. Encoder correctness and exact minimum distance are distinct mathematical results; the evidence does not indicate artificial splitting, circular attribution or duplicate awards. The demonstrated bridge warrants band2, but not unusually strong band3 impact. The remaining 23 points return to the downstream contributor; the existing upfront payout remains unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-1161-d391d6bdd64e-0b42f17a6abb"
       ],
       "report": "reports/pr-1658-6364b59d08dd-88a1701a93c3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T03:06:00.411Z",
+      "updatedAt": "2026-12-15T03:06:04.685Z",
       "commentId": 7681834901,
       "githubAuthorId": 335178093,
       "prCreatedAt": "2026-12-13T22:38:43Z",
