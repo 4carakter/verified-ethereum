@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM log2Strict is exact: some h iff value = 2^h, none iff no power of two, and log2Ceil agrees",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-1733-dc7edf402eb6-ce3623ec551c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49440509952",
-      "updatedAt": "2026-12-15T04:03:55.716Z",
+      "updatedAt": "2026-12-15T04:03:59.845Z",
       "commentId": 7684135380,
       "githubAuthorId": 116140708,
       "prCreatedAt": "2026-12-14T00:59:53Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-15T04:03:59.845Z"
     },
     {
       "id": "pr-1744-f401b5290e10-ee5a69ef1d19",
