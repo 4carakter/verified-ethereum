@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Byte-Preserving Combination of leanVM Pruned Merkle Openings",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -22,7 +22,7 @@
       ],
       "report": "reports/pr-2254-35008c46d32b-1d82d04c50a1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49636455334",
-      "updatedAt": "2026-12-16T01:27:05.102Z",
+      "updatedAt": "2026-12-16T01:27:11.531Z",
       "commentId": 7706731603,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-14T14:54:52Z",
