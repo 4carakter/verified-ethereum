@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM guest log2_ceil_in_the_exponent exact: acceptance taxonomy, wrap-alias classes, sharp window (0 hypotheses)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2202-132d9b262913-3e17b8aa7b37.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49636455334",
-      "updatedAt": "2026-12-16T00:06:58.752Z",
+      "updatedAt": "2026-12-16T00:07:12.218Z",
       "commentId": 7725827990,
       "githubAuthorId": 280567067,
       "prCreatedAt": "2026-12-14T13:29:51Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T00:07:12.218Z"
     },
     {
       "id": "pr-2207-0547507d54bd-374bc9520438",
