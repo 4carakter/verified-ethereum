@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM WHIR query sampling squeezes 14..73 challenges: sharp, monotone in stack, antitone in rate (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2835-ed59f29add83-44e6a6343459.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49671875334",
-      "updatedAt": "2026-12-16T03:33:08.567Z",
+      "updatedAt": "2026-12-16T03:33:13.147Z",
       "commentId": 7735820191,
       "githubAuthorId": 346366625,
       "prCreatedAt": "2026-12-15T12:56:40Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T03:33:13.147Z"
     },
     {
       "id": "pr-2338-eaeaf23a42a3-d9381597ef2b",
