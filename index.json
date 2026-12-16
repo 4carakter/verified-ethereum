@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WHIR/leanPCS multilinear Chevalley-Warning parity frontier: degree sum below m forces even common zeros, sharp at m (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2264-7c624cc23e7f-5e8988b6dfdb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49636455334",
-      "updatedAt": "2026-12-16T01:46:29.159Z",
+      "updatedAt": "2026-12-16T01:46:33.765Z",
       "commentId": 7750740398,
       "githubAuthorId": 280230258,
       "prCreatedAt": "2026-12-14T15:00:28Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-16T01:46:33.765Z"
     },
     {
       "id": "pr-2270-c6a6a80a6c21-687d764ce79d",
