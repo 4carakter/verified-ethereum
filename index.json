@@ -20,14 +20,38 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2254-35008c46d32b-1d82d04c50a1",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-516-420ae6cd6ed6-9c0b390b8815",
+            "points": "21",
+            "reason_excerpt": "The proof substantively reuses the upstream honest-opening completeness and verifier-output theorem: the final result invokes MerkleOpen.result to establish that the selected bytes, together with the preserved prefix, are accepted by openWith and yield the complete requested openings. This is useful mathematical infrastructure, but its contribution is replaceable by a direct completeness-and-serialization lemma, so it does not justify a higher band.",
+            "reason_hash": "5fa4d23b4e2a4e44d2c9f295ddccba07a0c0dc385e44d82129bd510203133b9d"
+          },
+          {
+            "band": 1,
+            "id": "pr-569-4b2a787ddc90-9c63019e143e",
+            "points": "21",
+            "reason_excerpt": "The proof uses the upstream exact per-level byte-count and fiber-count results in level_cost, deriving the equality 32 * (2 * |nodes(P ++ Q, l+1)| - |nodes(P, l)|) and then using that result in the aggregate overlap-savings calculation. This is concrete reuse of mathematical infrastructure, but the counting lemma can be replaced by a self-contained per-level count, so the evidence supports band 1 rather than a stronger impact band.",
+            "reason_hash": "01183cccd15c2a3d8fae4e3aa88fce5ecc35ea9cbaaf0555b92bad4b30f5bf2f"
+          }
+        ],
+        "reason": "Both dependencies are used in the proof body rather than merely cited, and the downstream result's exact use of the earlier artifacts was independently verified. The reuse is meaningful but bounded: the upstream results provide honest-opening completeness and exact level-cost counting, while the novel byte-selection and overlap argument belongs to the downstream contribution. No band 2 or band 3 allocation is supported by the evidence, and the unallocated reserve is not spent merely because it exists. The required downstream reference is included in the evidence."
+      },
       "dependencies": [
         "pr-516-420ae6cd6ed6-9c0b390b8815",
         "pr-569-4b2a787ddc90-9c63019e143e"
       ],
       "report": "reports/pr-2254-35008c46d32b-1d82d04c50a1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/49636455334",
-      "updatedAt": "2026-12-16T01:35:37.615Z",
+      "updatedAt": "2026-12-16T01:35:42.067Z",
       "commentId": 7706731603,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-14T14:54:52Z",
