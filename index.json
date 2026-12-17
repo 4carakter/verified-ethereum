@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2368-6bc51d46cee6-275618a04d8e",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 2,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "30",
+            "reason_excerpt": "The downstream proof applies the dependency's agreement bound at depth 64 to coeff and the equal-length zero list. Full-domain vanishing gives agreement on all 2^64 rows, contradicting agreement_card + 1 <= coeff.length unless coeff is zero. This supplies the binding argument for mu <= 63 and, through the downstream prefix-invariance reduction, supports binding for larger mu. It reuses a substantive WHIR-specific distance argument rather than a citation or routine infrastructure. Although replaceable by reproving that argument, the reuse is mathematically meaningful. The evidence supports band",
+            "reason_hash": "becee6b1230674ec6095201c62f31cb4ba69bd2372efca7a22d3ee08202030b1"
+          }
+        ],
+        "reason": "Award two bands, totaling 30 points from the existing 45-point reserve. The downstream result adds the two-threshold characterization, prefix reduction and sharpness constructions, so the earlier distance result is a substantive input rather than a duplicate of the downstream theorem. No circular attribution or artificial splitting is evidenced. The remaining 15 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged, with no recursive propagation."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-2368-6bc51d46cee6-275618a04d8e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50100236806",
-      "updatedAt": "2026-12-17T17:28:02.162Z",
+      "updatedAt": "2026-12-17T17:28:06.721Z",
       "commentId": 7752110379,
       "githubAuthorId": 283514716,
       "prCreatedAt": "2026-12-14T15:49:49Z",
