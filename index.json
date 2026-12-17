@@ -20,13 +20,30 @@
       "impactReserve": "95",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2538-74622366224b-3e57716c9616",
+        "status": "provisional",
+        "budget": 95,
+        "band_points": 31,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "31",
+            "reason_excerpt": "The downstream proof applies the earlier artifact's distance bound to establish that distinct messages agree on fewer than n queried positions along each fixed transcript. This bound supports both interpolation surjectivity in the low-query regime and uniqueness in the high-query regime. This is substantive, useful reuse of infrastructure specialized to the pinned evaluator, but its mathematical role is replaceable by a corresponding interpolation/distance argument. The evidence supports modest infrastructure impact, not discovery credit.",
+            "reason_hash": "31a9bba3280d971b8dc64a9a240ee7a80394d1ba10bbd2d6ab49095474066d37"
+          }
+        ],
+        "reason": "Allocate one band, paying 31 points from the existing 95-point reserve. The verified application and its explicit use in both proof branches establish meaningful reuse, rather than citation-only credit. Those applications are uses of one shared dependency, not separate awards. The evidence does not justify a higher band or demonstrate circular attribution or artificial splitting. The remaining 64 points return to the downstream contributor; the upfront payout is unchanged, with no additional issuance or recursive propagation."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-2538-74622366224b-3e57716c9616.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50129697542",
-      "updatedAt": "2026-12-17T19:44:46.319Z",
+      "updatedAt": "2026-12-17T19:44:51.076Z",
       "commentId": 7716758461,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-14T22:58:53Z",
