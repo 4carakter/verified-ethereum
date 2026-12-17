@@ -20,13 +20,30 @@
       "impactReserve": "65",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2490-505be27d9e59-f025a8ee27c5",
+        "status": "provisional",
+        "budget": 65,
+        "band_points": 21,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "21",
+            "reason_excerpt": "The downstream proof applies result.2.1 to bound agreement between two distinct length-n messages under the pinned WHIR evaluator. A fitting sample containing the exceptional row overlaps a punctured fit on at least n rows, forcing the messages to coincide and contradicting inconsistency of the whole domain. This substantively supplies the uniqueness step needed for the sharp deletion argument and equality classification. However, the reused evaluation-distance principle is replaceable known infrastructure; the deletion double count and strict induction are downstream contributions. The eviden",
+            "reason_hash": "8421aaf5f8644567e6a9dfd9c2f1c0eace1209657eee657a28314468d14cbfc5"
+          }
+        ],
+        "reason": "Award one band, paying 21 points from the existing 65-point reserve. Return the remaining 44 points to the downstream contributor; the 260-point upfront payout remains unchanged. The verified mathematical use supports this award, but not additional bands. No artificial splitting, duplicate award, or circular attribution is supported by the supplied evidence. No additional points or recursive propagation are authorized."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-2490-505be27d9e59-f025a8ee27c5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50106932571",
-      "updatedAt": "2026-12-17T18:16:48.928Z",
+      "updatedAt": "2026-12-17T18:16:53.701Z",
       "commentId": 7711285720,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-14T19:29:12Z",
