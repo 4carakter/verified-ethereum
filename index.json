@@ -13,7 +13,7 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM WHIR novelEval coefficient-binding exact frontier: vanishing on all of K binds iff L <= 2^64 and L <= 2^(mu+1) (formal)",
-      "status": "submitted",
+      "status": "provisional",
       "points": "0",
       "impact": null,
       "dependencies": [
@@ -21,7 +21,7 @@
       ],
       "report": "reports/pr-2368-6bc51d46cee6-275618a04d8e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50100236806",
-      "updatedAt": "2026-12-17T17:08:07.216Z",
+      "updatedAt": "2026-12-17T17:08:11.701Z",
       "commentId": 7752110379,
       "githubAuthorId": 283514716,
       "prCreatedAt": "2026-12-14T15:49:49Z",
