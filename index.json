@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Sharp WHIR local consistency with delayed message choice and exact equality classification",
       "status": "credited",
-      "points": "260",
+      "points": "304",
       "walletTotalPoints": {
         "impact_points": "10",
         "initial_points": "4728",
@@ -35,15 +35,15 @@
       "awardBudget": "325",
       "initialPaid": "260",
       "impactReserve": "65",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "44",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-2490-505be27d9e59-f025a8ee27c5",
-        "status": "provisional",
+        "status": "settled",
         "budget": 65,
         "band_points": 21,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "21",
+        "returned_points": "44",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-2490-505be27d9e59-f025a8ee27c5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50106932571",
-      "updatedAt": "2026-12-17T18:30:58.818Z",
+      "updatedAt": "2026-12-17T18:31:05.004Z",
       "commentId": 7711285720,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-14T19:29:12Z",
