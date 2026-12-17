@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM openWith general-height mixed-shift sharpness: [0, 1] accepts while [0, 1+2^(h+1)] rejects at every height",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2634-cf355fe077f5-591c337f0a17.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50129697542",
-      "updatedAt": "2026-12-17T20:04:31.673Z",
+      "updatedAt": "2026-12-17T20:04:36.139Z",
       "commentId": 7776717624,
       "githubAuthorId": 208847254,
       "prCreatedAt": "2026-12-15T02:51:38Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T20:04:36.139Z"
     },
     {
       "id": "pr-2565-cbfd989deee5-e90fde67b644",
