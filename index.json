@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WHIR novelEval and inducedWeight length hypotheses: exact truncation-defect laws, saturation additivity, sharpness",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2570-442ee5b21b32-7bc316eeeb70.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50129697542",
-      "updatedAt": "2026-12-17T19:38:11.995Z",
+      "updatedAt": "2026-12-17T19:38:16.849Z",
       "commentId": 7718660831,
       "githubAuthorId": 234795744,
       "prCreatedAt": "2026-12-15T00:24:59Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T19:38:16.849Z"
     },
     {
       "id": "pr-2567-77a69d18999d-ba5e608eb16f",
