@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Duplex sponge overwrite-as-XOR capacity isolation and pruned Merkle ancestor convergence over EthLib",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2642-8a0a290d6cad-dccff1ba4896.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50129697542",
-      "updatedAt": "2026-12-17T20:07:00.093Z",
+      "updatedAt": "2026-12-17T20:07:05.383Z",
       "commentId": 7722142755,
       "githubAuthorId": 241789846,
       "prCreatedAt": "2026-12-15T03:17:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T20:07:05.383Z"
     },
     {
       "id": "pr-2613-101bb1826ffa-445b0aab6eb9",
