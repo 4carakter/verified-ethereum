@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Tree opening exact: openingTokens and openingBytes depend only on the position set, with token-count bounds",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2496-404791b8ce05-9766d839e469.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50106932571",
-      "updatedAt": "2026-12-17T18:43:51.824Z",
+      "updatedAt": "2026-12-17T18:43:57.415Z",
       "commentId": 7711822067,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T19:49:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T18:43:57.415Z"
     },
     {
       "id": "pr-2559-50f1ffc39e27-5a5104144131",
