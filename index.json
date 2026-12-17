@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM WHIR commit-stack exact: commitStack by the three ladder shapes",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2432-e18872be30a3-1c3b6514e87b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50100236806",
-      "updatedAt": "2026-12-17T17:40:40.449Z",
+      "updatedAt": "2026-12-17T17:40:45.260Z",
       "commentId": 7706460312,
       "githubAuthorId": 279849387,
       "prCreatedAt": "2026-12-14T16:40:22Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T17:40:45.260Z"
     },
     {
       "id": "pr-2485-fa7e3a52e9b1-524777eb6fde",
