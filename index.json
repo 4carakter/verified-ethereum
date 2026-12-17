@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WHIR parallel repetition challenge-sharing frontier: exponent = independent blocks, full iff no sharing (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2593-5a5921cab17a-ebc9ddbe00c9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50129697542",
-      "updatedAt": "2026-12-17T19:55:02.863Z",
+      "updatedAt": "2026-12-17T19:55:07.355Z",
       "commentId": 7720574994,
       "githubAuthorId": 283393299,
       "prCreatedAt": "2026-12-15T01:14:02Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T19:55:07.355Z"
     },
     {
       "id": "pr-2613-101bb1826ffa-445b0aab6eb9",
