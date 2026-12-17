@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact pruned Merkle rebuild acceptance frontier: leaf-cover iff, lookup determinacy, outside entries invisible",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-2573-b2a70b100345-6e7c0e7640a5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50129697542",
-      "updatedAt": "2026-12-17T19:39:58.264Z",
+      "updatedAt": "2026-12-17T19:40:03.411Z",
       "commentId": 7724055462,
       "githubAuthorId": 283380729,
       "prCreatedAt": "2026-12-15T00:40:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-17T19:40:03.411Z"
     },
     {
       "id": "pr-2570-442ee5b21b32-7bc316eeeb70",
