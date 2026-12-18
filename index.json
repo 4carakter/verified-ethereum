@@ -14,7 +14,7 @@
       "verification": "verified",
       "title": "Uniform sampling is the unique minimax distribution on WHIR terminal query subsets",
       "status": "credited",
-      "points": "180",
+      "points": "210",
       "walletTotalPoints": {
         "impact_points": "10",
         "initial_points": "5396",
@@ -35,15 +35,15 @@
       "awardBudget": "225",
       "initialPaid": "180",
       "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
+      "reserveReturned": "30",
+      "reserveSettled": true,
       "impact": {
         "downstream": "pr-2565-cbfd989deee5-e90fde67b644",
-        "status": "provisional",
+        "status": "settled",
         "budget": 45,
         "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
+        "paid_points": "15",
+        "returned_points": "30",
         "allocations": [
           {
             "band": 1,
@@ -60,7 +60,7 @@
       ],
       "report": "reports/pr-2565-cbfd989deee5-e90fde67b644.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50378151066",
-      "updatedAt": "2026-12-18T21:40:58.339Z",
+      "updatedAt": "2026-12-18T21:41:04.672Z",
       "commentId": 7718366673,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-15T00:11:08Z",
