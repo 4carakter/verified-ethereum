@@ -20,13 +20,30 @@
       "impactReserve": "45",
       "reserveReturned": "0",
       "reserveSettled": false,
-      "impact": null,
+      "impact": {
+        "downstream": "pr-2565-cbfd989deee5-e90fde67b644",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "15",
+            "reason_excerpt": "The verified proof applies the earlier agreement bound both to cap each rival's agreement set at n−1 positions and to prove evaluation on n positions injective. Finite-cardinality surjectivity then enables forced-mismatch interpolation, realizing every required extremal agreement set against the fixed target. This is concrete mathematical reuse connecting the uniqueness argument to the pinned WHIR evaluator. However, the reused distance bound is replaceable known infrastructure, not the downstream signed-mass propagation or weight-isolation argument, so modest infrastructure credit is appropri",
+            "reason_hash": "6a8a292a63d8b926ceb6e02c5561d999be4659defc7c42ea8a7c619fc34f8621"
+          }
+        ],
+        "reason": "Award one band, paying 15 points from the existing 45-point reserve. The evidence supports meaningful infrastructure reuse, but not discovery credit or a higher impact band. The two applications support one integrated dependency award rather than separate awards. No circular attribution or duplicate allocation is evidenced. The remaining 30 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged."
+      },
       "dependencies": [
         "pr-499-9e3cf9168316-07c9b88d3fe2"
       ],
       "report": "reports/pr-2565-cbfd989deee5-e90fde67b644.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50279950247",
-      "updatedAt": "2026-12-18T11:09:53.363Z",
+      "updatedAt": "2026-12-18T11:09:58.266Z",
       "commentId": 7718366673,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-15T00:11:08Z",
