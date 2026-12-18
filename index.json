@@ -1,6 +1,73 @@
 {
   "entries": [
     {
+      "id": "pr-2565-cbfd989deee5-e90fde67b644",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 2565,
+      "head": "cbfd989deee56590a9d1e587a33e4170726f34c4",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "90a21d18db29f5316850f09b639d300b5b8bf1c6",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Uniform sampling is the unique minimax distribution on WHIR terminal query subsets",
+      "status": "credited",
+      "points": "180",
+      "walletTotalPoints": {
+        "impact_points": "10",
+        "initial_points": "5396",
+        "mode": "contribution points on this Intelligent Contract",
+        "note_points": "300",
+        "points": "5406",
+        "problem": "verified-ethereum",
+        "returned_points": "596",
+        "total_award_budgets": "260300",
+        "total_awarded": "258730",
+        "total_impact_points": "7771",
+        "total_initial_points": "250959",
+        "total_note_points": "11700",
+        "total_reserved_points": "1570",
+        "total_returned_points": "43659",
+        "transferable": false
+      },
+      "awardBudget": "225",
+      "initialPaid": "180",
+      "impactReserve": "45",
+      "reserveReturned": "0",
+      "reserveSettled": false,
+      "impact": {
+        "downstream": "pr-2565-cbfd989deee5-e90fde67b644",
+        "status": "provisional",
+        "budget": 45,
+        "band_points": 15,
+        "paid_points": "0",
+        "returned_points": "0",
+        "allocations": [
+          {
+            "band": 1,
+            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
+            "points": "15",
+            "reason_excerpt": "The verified proof applies the earlier agreement bound both to cap each rival's agreement set at n−1 positions and to prove evaluation on n positions injective. Finite-cardinality surjectivity then enables forced-mismatch interpolation, realizing every required extremal agreement set against the fixed target. This is concrete mathematical reuse connecting the uniqueness argument to the pinned WHIR evaluator. However, the reused distance bound is replaceable known infrastructure, not the downstream signed-mass propagation or weight-isolation argument, so modest infrastructure credit is appropri",
+            "reason_hash": "6a8a292a63d8b926ceb6e02c5561d999be4659defc7c42ea8a7c619fc34f8621"
+          }
+        ],
+        "reason": "Award one band, paying 15 points from the existing 45-point reserve. The evidence supports meaningful infrastructure reuse, but not discovery credit or a higher impact band. The two applications support one integrated dependency award rather than separate awards. No circular attribution or duplicate allocation is evidenced. The remaining 30 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged."
+      },
+      "dependencies": [
+        "pr-499-9e3cf9168316-07c9b88d3fe2"
+      ],
+      "report": "reports/pr-2565-cbfd989deee5-e90fde67b644.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50378151066",
+      "updatedAt": "2026-12-18T21:39:45.025Z",
+      "commentId": 7718366673,
+      "githubAuthorId": 15322348,
+      "prCreatedAt": "2026-12-15T00:11:08Z",
+      "needsResume": true,
+      "decidedAt": "2026-12-18T11:08:09.666Z"
+    },
+    {
       "id": "pr-3348-fda00fbfba23-042a33cfe50d",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -4349,73 +4416,6 @@
       "failureKind": "proof-invalid",
       "needsResume": false,
       "decidedAt": "2026-12-18T11:16:47.737Z"
-    },
-    {
-      "id": "pr-2565-cbfd989deee5-e90fde67b644",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 2565,
-      "head": "cbfd989deee56590a9d1e587a33e4170726f34c4",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "90a21d18db29f5316850f09b639d300b5b8bf1c6",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Uniform sampling is the unique minimax distribution on WHIR terminal query subsets",
-      "status": "credited",
-      "points": "180",
-      "walletTotalPoints": {
-        "impact_points": "10",
-        "initial_points": "5396",
-        "mode": "contribution points on this Intelligent Contract",
-        "note_points": "300",
-        "points": "5406",
-        "problem": "verified-ethereum",
-        "returned_points": "596",
-        "total_award_budgets": "260300",
-        "total_awarded": "258730",
-        "total_impact_points": "7771",
-        "total_initial_points": "250959",
-        "total_note_points": "11700",
-        "total_reserved_points": "1570",
-        "total_returned_points": "43659",
-        "transferable": false
-      },
-      "awardBudget": "225",
-      "initialPaid": "180",
-      "impactReserve": "45",
-      "reserveReturned": "0",
-      "reserveSettled": false,
-      "impact": {
-        "downstream": "pr-2565-cbfd989deee5-e90fde67b644",
-        "status": "provisional",
-        "budget": 45,
-        "band_points": 15,
-        "paid_points": "0",
-        "returned_points": "0",
-        "allocations": [
-          {
-            "band": 1,
-            "id": "pr-499-9e3cf9168316-07c9b88d3fe2",
-            "points": "15",
-            "reason_excerpt": "The verified proof applies the earlier agreement bound both to cap each rival's agreement set at n−1 positions and to prove evaluation on n positions injective. Finite-cardinality surjectivity then enables forced-mismatch interpolation, realizing every required extremal agreement set against the fixed target. This is concrete mathematical reuse connecting the uniqueness argument to the pinned WHIR evaluator. However, the reused distance bound is replaceable known infrastructure, not the downstream signed-mass propagation or weight-isolation argument, so modest infrastructure credit is appropri",
-            "reason_hash": "6a8a292a63d8b926ceb6e02c5561d999be4659defc7c42ea8a7c619fc34f8621"
-          }
-        ],
-        "reason": "Award one band, paying 15 points from the existing 45-point reserve. The evidence supports meaningful infrastructure reuse, but not discovery credit or a higher impact band. The two applications support one integrated dependency award rather than separate awards. No circular attribution or duplicate allocation is evidenced. The remaining 30 points return to the downstream contributor; the upfront payout and fixed total budget remain unchanged."
-      },
-      "dependencies": [
-        "pr-499-9e3cf9168316-07c9b88d3fe2"
-      ],
-      "report": "reports/pr-2565-cbfd989deee5-e90fde67b644.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50279950247",
-      "updatedAt": "2026-12-18T11:10:03.091Z",
-      "commentId": 7718366673,
-      "githubAuthorId": 15322348,
-      "prCreatedAt": "2026-12-15T00:11:08Z",
-      "needsResume": true,
-      "decidedAt": "2026-12-18T11:08:09.666Z"
     },
     {
       "id": "pr-2703-4297751cd5a3-666938a82ce3",
