@@ -1,6 +1,34 @@
 {
   "entries": [
     {
+      "id": "pr-2565-cbfd989deee5-e90fde67b644",
+      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
+      "chainId": 61999,
+      "repository": "MuncleUscles/verified-ethereum",
+      "pr": 2565,
+      "head": "cbfd989deee56590a9d1e587a33e4170726f34c4",
+      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
+      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
+      "protocolCommit": "90a21d18db29f5316850f09b639d300b5b8bf1c6",
+      "evidenceKind": "formal",
+      "verification": "verified",
+      "title": "Uniform sampling is the unique minimax distribution on WHIR terminal query subsets",
+      "status": "provisional",
+      "points": "0",
+      "impact": null,
+      "dependencies": [
+        "pr-499-9e3cf9168316-07c9b88d3fe2"
+      ],
+      "report": "reports/pr-2565-cbfd989deee5-e90fde67b644.json",
+      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50279950247",
+      "updatedAt": "2026-12-18T11:06:19.197Z",
+      "commentId": 7718366673,
+      "mergeFailedAt": "2026-12-18T10:56:34.755Z",
+      "githubAuthorId": 15322348,
+      "prCreatedAt": "2026-12-15T00:11:08Z",
+      "needsResume": true
+    },
+    {
       "id": "pr-2703-4297751cd5a3-666938a82ce3",
       "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
       "chainId": 61999,
@@ -199,34 +227,6 @@
       "failureKind": "checker-limit",
       "needsResume": false,
       "decidedAt": "2026-12-18T10:57:44.690Z"
-    },
-    {
-      "id": "pr-2565-cbfd989deee5-e90fde67b644",
-      "contract": "0x10092E065eA4cdbc29Be45Fc832E987b12192899",
-      "chainId": 61999,
-      "repository": "MuncleUscles/verified-ethereum",
-      "pr": 2565,
-      "head": "cbfd989deee56590a9d1e587a33e4170726f34c4",
-      "wallet": "0x089aE2d7EFD134A5d5a41A334435A28A35D43DE3",
-      "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
-      "protocolCommit": "90a21d18db29f5316850f09b639d300b5b8bf1c6",
-      "evidenceKind": "formal",
-      "verification": "verified",
-      "title": "Uniform sampling is the unique minimax distribution on WHIR terminal query subsets",
-      "status": "provisional",
-      "points": "0",
-      "impact": null,
-      "dependencies": [
-        "pr-499-9e3cf9168316-07c9b88d3fe2"
-      ],
-      "report": "reports/pr-2565-cbfd989deee5-e90fde67b644.json",
-      "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50279950247",
-      "updatedAt": "2026-12-18T10:56:34.757Z",
-      "commentId": 7718366673,
-      "mergeFailedAt": "2026-12-18T10:56:34.755Z",
-      "githubAuthorId": 15322348,
-      "prCreatedAt": "2026-12-15T00:11:08Z",
-      "needsResume": true
     },
     {
       "id": "pr-1525-59edaebe9f9b-f77869e0c104",
