@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM step 6 keccakClaims exact frontier: seven challenges, output/input weight windows 0..35 and 48..74, dot truncation",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3606-b43e4170dca8-c8b5df285594.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50550806885",
-      "updatedAt": "2026-12-19T23:53:12.205Z",
+      "updatedAt": "2026-12-19T23:53:17.001Z",
       "commentId": 7865408118,
       "githubAuthorId": 280403592,
       "prCreatedAt": "2026-12-19T10:28:11Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T23:53:17.001Z"
     },
     {
       "id": "pr-3605-f670804c27b3-b192eac38580",
