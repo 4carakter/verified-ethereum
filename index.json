@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Elf64.parse ignores DT_RUNPATH/DT_RPATH: loader resolves libc.so.6 from /tmp/evil while all structural checks pass",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3599-bf1e2de9395c-00e52a4da4ff.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50550806885",
-      "updatedAt": "2026-12-19T23:23:06.796Z",
+      "updatedAt": "2026-12-19T23:23:11.000Z",
       "commentId": 7865063844,
       "githubAuthorId": 280230258,
       "prCreatedAt": "2026-12-19T10:01:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T23:23:11.000Z"
     },
     {
       "id": "pr-3595-cab2aae82020-626478783ea3",
