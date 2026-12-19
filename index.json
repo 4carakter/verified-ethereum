@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM lxQ exact window fiber: 48 entries, window bytes recovered at block ends, middle 24 bits exactly (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3595-cab2aae82020-626478783ea3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50550806885",
-      "updatedAt": "2026-12-19T23:21:24.815Z",
+      "updatedAt": "2026-12-19T23:21:29.254Z",
       "commentId": 7865030384,
       "githubAuthorId": 335178093,
       "prCreatedAt": "2026-12-19T09:56:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T23:21:29.254Z"
     },
     {
       "id": "pr-3603-d707638455ec-75e93c0254d7",
