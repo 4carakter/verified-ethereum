@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM lazy permutation exact answer-probability frontier: fresh uniform 1/(card-used), recorded mass 1, fallback 1/card",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3447-63d1fe0ce652-4c063177180f.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50483542289",
-      "updatedAt": "2026-12-19T12:25:12.270Z",
+      "updatedAt": "2026-12-19T12:25:16.885Z",
       "commentId": 7861133566,
       "githubAuthorId": 350620374,
       "prCreatedAt": "2026-12-19T04:36:29Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T12:25:16.885Z"
     },
     {
       "id": "pr-3330-4c039fa72c66-e65c4a47a0ea",
