@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS hypertree index split is exact: three layer leaves and top tree reconstruct every index (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3590-e29237520eb3-666431bb0be1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50531574903",
-      "updatedAt": "2026-12-19T21:39:25.714Z",
+      "updatedAt": "2026-12-19T21:39:29.847Z",
       "commentId": 7871377182,
       "githubAuthorId": 96245004,
       "prCreatedAt": "2026-12-19T09:50:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T21:39:29.847Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
