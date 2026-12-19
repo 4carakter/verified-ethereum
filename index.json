@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM assemble child gate defect: empty deferred point passes the value check, claim does not hold, bytes do not decode",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3360-9f455388b51c-dd43c52ffa41.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50483542289",
-      "updatedAt": "2026-12-19T12:27:14.125Z",
+      "updatedAt": "2026-12-19T12:27:17.967Z",
       "commentId": 7866706012,
       "githubAuthorId": 283084180,
       "prCreatedAt": "2026-12-18T19:13:37Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T12:27:17.967Z"
     },
     {
       "id": "pr-3330-4c039fa72c66-e65c4a47a0ea",
