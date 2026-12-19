@@ -13,17 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Kraken AArch64 SUBS/CondCode exact dichotomy: NZCV after subtraction decides unsigned and signed comparisons, overflow sharp",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3556-268a1a892efc-3a95e8ddee30.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50520340210",
-      "updatedAt": "2026-12-19T18:03:29.332Z",
+      "updatedAt": "2026-12-19T18:03:32.981Z",
       "commentId": 7864250850,
       "githubAuthorId": 279915499,
       "prCreatedAt": "2026-12-19T08:57:41Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-19T18:03:32.981Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
