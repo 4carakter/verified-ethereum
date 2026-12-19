@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "LeanDA exact frontier: normalized subspace vanishing on span, dual codeword at 0, symbol/cell sizes, padded rows and 64-byte commitment preimage",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3252-752a25f0d16c-c17c2825056b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50447507133",
-      "updatedAt": "2026-12-19T06:19:54.069Z",
+      "updatedAt": "2026-12-19T06:20:00.850Z",
       "commentId": 7833090772,
       "githubAuthorId": 280344240,
       "prCreatedAt": "2026-12-18T07:05:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T06:20:00.850Z"
     },
     {
       "id": "pr-3251-be987ee8b266-3b0557ffc052",
