@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS pinned wire partition exact and EIP-8288/8504 32-byte field-width frontier (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3418-185a72d42e4c-48429dfc944b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50454610789",
-      "updatedAt": "2026-12-19T11:17:15.480Z",
+      "updatedAt": "2026-12-19T11:17:19.673Z",
       "commentId": 7858159464,
       "githubAuthorId": 284278770,
       "prCreatedAt": "2026-12-19T01:10:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T11:17:19.673Z"
     },
     {
       "id": "pr-3417-6f08c76eee21-71498dc9ef7e",
