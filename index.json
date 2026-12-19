@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Spec.Field exact additivity frontier: K.clmul xor-bilinear, K.mul and E.mul distribute over addition, 0 hypotheses",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3570-6e60f646b2e5-7b22e49f1fb1.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50520633653",
-      "updatedAt": "2026-12-19T18:41:50.343Z",
+      "updatedAt": "2026-12-19T18:41:55.052Z",
       "commentId": 7864569281,
       "githubAuthorId": 283519863,
       "prCreatedAt": "2026-12-19T09:22:31Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T18:41:55.052Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
