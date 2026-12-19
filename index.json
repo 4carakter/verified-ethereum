@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM ElfWitness flatSecsOk defect: dirSizes misalignment passes, flattened size lookup aliases",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3540-d04627bb915d-fff75c9f43e4.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50497041670",
-      "updatedAt": "2026-12-19T16:33:25.065Z",
+      "updatedAt": "2026-12-19T16:33:29.393Z",
       "commentId": 7863878735,
       "githubAuthorId": 354910491,
       "prCreatedAt": "2026-12-19T08:27:32Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T16:33:29.393Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
