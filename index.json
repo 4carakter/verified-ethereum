@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM RPM interpreter composition exact: interpreting a sequenced free computation sequences the interpretations",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3397-de63b2eb25d3-aa2f96819060.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50454610789",
-      "updatedAt": "2026-12-19T10:48:19.673Z",
+      "updatedAt": "2026-12-19T10:48:23.815Z",
       "commentId": 7855822747,
       "githubAuthorId": 279929159,
       "prCreatedAt": "2026-12-18T23:01:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T10:48:23.815Z"
     },
     {
       "id": "pr-3400-9833b53a9e8a-7d443ea747b6",
