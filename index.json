@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "cubePoint = selectorPoint exact interface: WHIR prover point is verifier selector point, entry dichotomy",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3367-2bc72ad7a8a3-7aba5b1b1ee7.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50454610789",
-      "updatedAt": "2026-12-19T09:53:49.757Z",
+      "updatedAt": "2026-12-19T09:53:54.215Z",
       "commentId": 7852901130,
       "githubAuthorId": 283516992,
       "prCreatedAt": "2026-12-18T20:41:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T09:53:54.215Z"
     },
     {
       "id": "pr-3368-94c431474cbc-d83b348e2aa1",
