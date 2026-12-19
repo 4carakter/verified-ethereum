@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM RPM Free.bind query-cost exact frontier: budgets add sharply, projection holds, uniform continuation bound fails on unreachable unbounded branch (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3450-a88719b69407-3d4965378b46.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50483542289",
-      "updatedAt": "2026-12-19T12:28:39.461Z",
+      "updatedAt": "2026-12-19T12:28:43.340Z",
       "commentId": 7861017569,
       "githubAuthorId": 143047332,
       "prCreatedAt": "2026-12-19T04:42:35Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T12:28:43.340Z"
     },
     {
       "id": "pr-3360-9f455388b51c-dd43c52ffa41",
