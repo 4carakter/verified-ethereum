@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact kernel of leanVM tableInit: equality iff the placed global columns agree after the ofK lift, unplaced columns invisible",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3444-78decf8695fa-f6b7159395eb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50466340580",
-      "updatedAt": "2026-12-19T12:06:37.416Z",
+      "updatedAt": "2026-12-19T12:06:42.938Z",
       "commentId": 7860701554,
       "githubAuthorId": 282210815,
       "prCreatedAt": "2026-12-19T04:16:36Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T12:06:42.938Z"
     },
     {
       "id": "pr-3441-c8a0a5ae2592-05c1f37f3dd8",
