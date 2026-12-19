@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanXMSS wire exact partition: 80 chain values + 32 path nodes reconstruct 2264-byte signature, leaf range [0,2^32), key 20+20 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3485-cfe574094816-059b41c140f8.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50489542890",
-      "updatedAt": "2026-12-19T13:40:52.776Z",
+      "updatedAt": "2026-12-19T13:40:57.029Z",
       "commentId": 7862362047,
       "githubAuthorId": 318500672,
       "prCreatedAt": "2026-12-19T06:27:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:40:57.029Z"
     },
     {
       "id": "pr-3486-f1beba36a7aa-6d4280ecfcd2",
