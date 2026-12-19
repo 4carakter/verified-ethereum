@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "LeanDA membership vanishing frontier: subspace polynomial and normalized form vanish on the initial span, dual codeword at zero is 1, inner product zero laws",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3523-19eaa0ca5cdf-0cf5b2d177bf.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50494400226",
-      "updatedAt": "2026-12-19T15:20:02.333Z",
+      "updatedAt": "2026-12-19T15:20:07.537Z",
       "commentId": 7863317976,
       "githubAuthorId": 318540259,
       "prCreatedAt": "2026-12-19T07:42:48Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T15:20:07.537Z"
     },
     {
       "id": "pr-3522-46cad2ef0267-6d52f0a111c5",
