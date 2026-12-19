@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM sumcheck wire exact frontier: omitted coefficient is the only invisibility, claim restores it iff the round constraint holds (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3502-55e2abb45f59-9a55f43d3287.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50492250677",
-      "updatedAt": "2026-12-19T14:27:29.009Z",
+      "updatedAt": "2026-12-19T14:27:33.843Z",
       "commentId": 7862929520,
       "githubAuthorId": 354909917,
       "prCreatedAt": "2026-12-19T07:11:39Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:27:33.843Z"
     },
     {
       "id": "pr-3499-f3badac16227-6414b1b99883",
