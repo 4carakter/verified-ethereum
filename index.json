@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS layerRoot exact frontier: acceptance iff digit sum 375, 20-byte root, 804+20h signature window, digits framing",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3522-46cad2ef0267-6d52f0a111c5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50494400226",
-      "updatedAt": "2026-12-19T15:18:21.346Z",
+      "updatedAt": "2026-12-19T15:18:26.486Z",
       "commentId": 7863318392,
       "githubAuthorId": 280329908,
       "prCreatedAt": "2026-12-19T07:42:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T15:18:26.486Z"
     },
     {
       "id": "pr-3521-1f2fc0c6fa29-9b26045ff72f",
