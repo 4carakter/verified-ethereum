@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM keccakLimbTerms cancellation frontier: exactly six message-cell limbs cancel, edge columns 92/93, interior lanes 24-27 (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3598-be58352a7037-34363fe84482.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50550806885",
-      "updatedAt": "2026-12-19T23:41:41.199Z",
+      "updatedAt": "2026-12-19T23:41:46.068Z",
       "commentId": 7865063633,
       "githubAuthorId": 335178093,
       "prCreatedAt": "2026-12-19T10:00:46Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T23:41:46.068Z"
     },
     {
       "id": "pr-3604-57e80bd330b8-d0c50c5ebca3",
