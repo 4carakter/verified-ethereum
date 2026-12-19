@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Kraken x86-64 label-resolution sentinel frontier: unresolved label resolves to -1, colliding with a label placed at -1",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3468-228c54da6061-b9db60d3cded.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50485499339",
-      "updatedAt": "2026-12-19T13:04:02.115Z",
+      "updatedAt": "2026-12-19T13:04:06.672Z",
       "commentId": 7861829296,
       "githubAuthorId": 283380729,
       "prCreatedAt": "2026-12-19T05:45:50Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:04:06.672Z"
     },
     {
       "id": "pr-3482-2e6cadb2db63-128e354d1099",
