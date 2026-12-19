@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM RustcIngest unescape: octal escapes truncate mod 256, GNU \\x and \\a rejected",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3499-f3badac16227-6414b1b99883.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50492250677",
-      "updatedAt": "2026-12-19T14:25:55.665Z",
+      "updatedAt": "2026-12-19T14:26:00.566Z",
       "commentId": 7862821693,
       "githubAuthorId": 318125920,
       "prCreatedAt": "2026-12-19T07:04:21Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:26:00.566Z"
     },
     {
       "id": "pr-3494-6dce26dc4296-960d7680d346",
