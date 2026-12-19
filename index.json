@@ -11,17 +11,19 @@
       "policy": "70093dfc64fbd3586dc6f61b60e143eb2f8cde52a6041531ad22af8082c18d90",
       "protocolCommit": "9bca3a63db7e3a5902c2d76adb2cf5f10a66fa7f",
       "title": "Submission PR #3138",
-      "status": "verifying",
+      "status": "invalid",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3138-e5f924f7ed71-7ff118b7f786.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50433023378",
-      "updatedAt": "2026-12-19T02:53:31.659Z",
+      "updatedAt": "2026-12-19T02:53:56.983Z",
       "commentId": 7783278401,
       "githubAuthorId": 57105473,
       "prCreatedAt": "2026-12-16T19:31:01Z",
-      "needsResume": true
+      "failureKind": "proof-invalid",
+      "needsResume": false,
+      "decidedAt": "2026-12-19T02:53:56.983Z"
     },
     {
       "id": "pr-3152-7eb9c55e2612-3651113a4cfe",
