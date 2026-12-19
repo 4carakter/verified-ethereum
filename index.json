@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact Fiat-Shamir oracle-programming frontier over pinned WHIR subspaceRoots: consistency iff, first-conflict precedence, k+q<=2^(subspaceRoots n).length",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3446-bac3599b0872-23234aa87613.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50483542289",
-      "updatedAt": "2026-12-19T12:50:08.128Z",
+      "updatedAt": "2026-12-19T12:50:12.828Z",
       "commentId": 7867102872,
       "githubAuthorId": 280563250,
       "prCreatedAt": "2026-12-19T04:25:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T12:50:12.828Z"
     },
     {
       "id": "pr-3464-38ce1f15a76e-dc258e689851",
