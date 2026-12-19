@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Collides digest dichotomy: Keccak equality is identity or collision, collisions compose modulo identity",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3272-f099bf8c8546-157cc30ca874.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50449479632",
-      "updatedAt": "2026-12-19T06:51:34.909Z",
+      "updatedAt": "2026-12-19T06:51:39.297Z",
       "commentId": 7838709367,
       "githubAuthorId": 274987936,
       "prCreatedAt": "2026-12-18T11:13:12Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T06:51:39.297Z"
     },
     {
       "id": "pr-3256-92d58ad944d6-131b45abc2a9",
