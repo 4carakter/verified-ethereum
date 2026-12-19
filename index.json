@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM Spec.Field exact unit/zero frontier: K.mul/E.mul left unit and zero annihilator, pow/inv boundaries, 0 hypotheses",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3571-b44290f4f8f7-532b6cfbe61b.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50520633653",
-      "updatedAt": "2026-12-19T19:10:58.394Z",
+      "updatedAt": "2026-12-19T19:11:03.134Z",
       "commentId": 7864585370,
       "githubAuthorId": 283519863,
       "prCreatedAt": "2026-12-19T09:23:42Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T19:11:03.134Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
