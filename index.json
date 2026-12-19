@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM byteWindows/wordOf exact frontier: bit-exact placed-run reconstruction inside one word, shift-wrap aliasing past it",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3546-389c0e212670-ebae9319eed9.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50497041670",
-      "updatedAt": "2026-12-19T16:37:10.683Z",
+      "updatedAt": "2026-12-19T16:37:15.255Z",
       "commentId": 7864044215,
       "githubAuthorId": 145528837,
       "prCreatedAt": "2026-12-19T08:39:55Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T16:37:15.255Z"
     },
     {
       "id": "pr-3545-acff8eccd19a-76b00b781a7e",
