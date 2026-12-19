@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM keccakOutColumn exact frontier: two-regime entries, row dependence, truncation and saturation (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3486-f1beba36a7aa-6d4280ecfcd2.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50492250677",
-      "updatedAt": "2026-12-19T13:49:38.232Z",
+      "updatedAt": "2026-12-19T13:49:42.651Z",
       "commentId": 7862564706,
       "githubAuthorId": 280330226,
       "prCreatedAt": "2026-12-19T06:38:25Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:49:42.651Z"
     },
     {
       "id": "pr-2655-1b8243bcf547-8609aec08c28",
