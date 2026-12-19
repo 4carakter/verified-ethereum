@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Elf64.parse ignores DT_AUDIT and DT_DEPAUDIT: loader-loaded auditor evil.so passes all structural checks",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3453-9668a1b7d1d7-e33e97559633.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50483542289",
-      "updatedAt": "2026-12-19T12:37:52.595Z",
+      "updatedAt": "2026-12-19T12:37:57.012Z",
       "commentId": 7861170883,
       "githubAuthorId": 280564648,
       "prCreatedAt": "2026-12-19T04:54:59Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T12:37:57.012Z"
     },
     {
       "id": "pr-3463-9b87345e4287-7a15c0c76537",
