@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Exact leanVM leanSPHINCS verifier frontier: 6772-byte signature decomposition, digest bounds and FORS key length (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3488-509801189690-ec2a3fe0c5e3.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50492250677",
-      "updatedAt": "2026-12-19T14:02:23.554Z",
+      "updatedAt": "2026-12-19T14:02:30.847Z",
       "commentId": 7862665649,
       "githubAuthorId": 280232170,
       "prCreatedAt": "2026-12-19T06:45:34Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T14:02:30.847Z"
     },
     {
       "id": "pr-3487-82dbeee2cca1-4abf2ddd7b57",
