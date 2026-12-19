@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "STARK trace-shift eigen frontier: shift f = C c * f iff support degrees satisfy g^n = c, shift injective (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3472-5360e7042f97-c33db583f604.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50485499339",
-      "updatedAt": "2026-12-19T13:08:24.320Z",
+      "updatedAt": "2026-12-19T13:08:29.389Z",
       "commentId": 7862056145,
       "githubAuthorId": 283393299,
       "prCreatedAt": "2026-12-19T06:05:18Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T13:08:29.389Z"
     },
     {
       "id": "pr-3477-5583617751d8-297211f5f5b2",
