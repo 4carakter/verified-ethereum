@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "LeanDA dual codeword exact low-coordinate frontier: W_1 values at 2 and 3, dual at 1 is 1+z, dual at 2 and 3 factor exactly (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3528-95eec9c0b648-28a415af4d7a.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50494400226",
-      "updatedAt": "2026-12-19T15:36:40.784Z",
+      "updatedAt": "2026-12-19T15:36:45.459Z",
       "commentId": 7863523396,
       "githubAuthorId": 280342291,
       "prCreatedAt": "2026-12-19T07:59:24Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-19T15:36:45.459Z"
     },
     {
       "id": "pr-3525-070b45c1bfb4-418a6be0c098",
