@@ -13,17 +13,20 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Kraken AArch64 ShiftRegExpr exact frontier: shifts at or beyond 64 annihilate or sign-fill, ROR periodic",
-      "status": "verifying",
+      "status": "rejected",
+      "reason": "one active contribution per GitHub account; finish or expire the existing claim",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3613-ae5a1c82bed7-fcee6af50e90.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50573535666",
-      "updatedAt": "2026-12-20T03:46:22.075Z",
+      "updatedAt": "2026-12-20T03:46:25.753Z",
       "commentId": 7865619922,
       "githubAuthorId": 279915499,
       "prCreatedAt": "2026-12-19T10:45:55Z",
-      "needsResume": true
+      "failureKind": "state",
+      "needsResume": false,
+      "decidedAt": "2026-12-20T03:46:25.753Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
