@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Three AArch64 GOT caller-scanner defects in Bridge.Elf.Arm.BinaryBridge.armCallersOf (leanVM@1dc25498)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3637-e95f4aecec5d-1b85adb6e8bb.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50560148688",
-      "updatedAt": "2026-12-20T01:37:11.331Z",
+      "updatedAt": "2026-12-20T01:37:16.835Z",
       "commentId": 7865899508,
       "githubAuthorId": 10135872,
       "prCreatedAt": "2026-12-19T11:07:45Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T01:37:16.835Z"
     },
     {
       "id": "pr-3645-377d4bde5a19-de51521bf021",
