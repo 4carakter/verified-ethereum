@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS verify exact acceptance frontier: FORS key, three layerRoots, position reconstruction and 6772-byte segmentation",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3635-530003a1db9f-0dd49c30be78.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50560148688",
-      "updatedAt": "2026-12-20T00:50:03.679Z",
+      "updatedAt": "2026-12-20T00:50:08.747Z",
       "commentId": 7865898573,
       "githubAuthorId": 129782108,
       "prCreatedAt": "2026-12-19T11:05:20Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T00:50:08.747Z"
     },
     {
       "id": "pr-3633-a1978ee305ed-b66ea03fad4a",
