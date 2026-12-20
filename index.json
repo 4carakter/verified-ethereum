@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Sharp recovery dimension m r + 1 for scaled leanVM eqEval from radius-r binary masks at m constant centres",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3665-adb92a76fc3b-f715c5a7060c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50581750138",
-      "updatedAt": "2026-12-20T05:41:07.585Z",
+      "updatedAt": "2026-12-20T05:41:12.188Z",
       "commentId": 7866517319,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-19T11:49:41Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T05:41:12.188Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
