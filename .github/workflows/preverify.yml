@@ -134,7 +134,7 @@ jobs:
         if: steps.prepare.outputs.ready == 'true' && steps.prepare.outputs.needs_lean == 'true'
         run: bash github/hosted-build-full-lean-v7.sh
         env:
-          FULL_LEAN_V7_IMAGE: ghcr.io/muncleuscles/open-math-verified-ethereum-v7@sha256:8a3ef58bbdd89eb43b1ec551c8828f8d1d3a709bc376877ee95ecc275a1b7b0c
+          FULL_LEAN_V7_IMAGE: ghcr.io/muncleuscles/open-math-verified-ethereum-v7@sha256:b90564f6f144ea282641a22c3e87ef5206e45ed7a2959016b659a413b6430f58
       - name: Run isolated pre-verification
         if: steps.prepare.outputs.ready == 'true'
         run: node github/open-preverify.mjs --verify
