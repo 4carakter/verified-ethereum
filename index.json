@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "Which exact challenge multiplicities can a list of leanVM plain quadratic sumcheck differences realize?",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3649-0ee9797a617c-8f3e155f197c.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50566847770",
-      "updatedAt": "2026-12-20T02:27:08.875Z",
+      "updatedAt": "2026-12-20T02:27:13.496Z",
       "commentId": 7866186066,
       "githubAuthorId": 15322348,
       "prCreatedAt": "2026-12-19T11:30:33Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T02:27:13.496Z"
     },
     {
       "id": "pr-3648-0c7cb8a081ac-b44309b0db46",
