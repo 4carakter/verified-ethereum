@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "WHIR degree-1 multilinear fourth-moment Khintchine exact frontier: E[f^4] at most 3(E[f^2])^2, exact deficit, equality only for the zero form (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3664-e9bd5fcbd89e-1a1c04458b1e.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50581802191",
-      "updatedAt": "2026-12-20T05:23:12.354Z",
+      "updatedAt": "2026-12-20T05:23:17.374Z",
       "commentId": 7866456617,
       "githubAuthorId": 280337780,
       "prCreatedAt": "2026-12-19T11:46:30Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T05:23:17.374Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
