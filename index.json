@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM GKR foldStride exact spec: stride fold is the MLE with coordinate h bound at the challenge",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3651-bb751fc27e61-4c555f20c787.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50566847770",
-      "updatedAt": "2026-12-20T02:38:29.741Z",
+      "updatedAt": "2026-12-20T02:38:33.795Z",
       "commentId": 7866203344,
       "githubAuthorId": 280340452,
       "prCreatedAt": "2026-12-19T11:30:56Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T02:38:33.795Z"
     },
     {
       "id": "pr-3650-ee198d05bdce-c7152c2f95e5",
