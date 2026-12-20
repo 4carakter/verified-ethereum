@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanSPHINCS digest framing and address encoding exact: 120-byte preimage parseable, address injective on field ranges, type-byte separation (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3650-ee198d05bdce-c7152c2f95e5.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50566847770",
-      "updatedAt": "2026-12-20T02:36:53.868Z",
+      "updatedAt": "2026-12-20T02:36:58.445Z",
       "commentId": 7866192389,
       "githubAuthorId": 64903752,
       "prCreatedAt": "2026-12-19T11:30:47Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T02:36:58.445Z"
     },
     {
       "id": "pr-3653-2b8800b076e7-6104e2ebe973",
