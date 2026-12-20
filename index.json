@@ -13,17 +13,19 @@
       "evidenceKind": "formal",
       "verification": "verified",
       "title": "leanVM KECCAK input words exact shape: 27 words, position-wise window specification (formal)",
-      "status": "provisional",
+      "status": "rejected",
       "points": "0",
       "impact": null,
       "dependencies": [],
       "report": "reports/pr-3640-a8ef9db6f7f2-ffd1b2ed2b65.json",
       "run": "https://github.com/MuncleUscles/verified-ethereum/actions/runs/50560148688",
-      "updatedAt": "2026-12-20T01:10:25.471Z",
+      "updatedAt": "2026-12-20T01:10:30.982Z",
       "commentId": 7866093069,
       "githubAuthorId": 142988118,
       "prCreatedAt": "2026-12-19T11:20:04Z",
-      "needsResume": true
+      "failureKind": "jury-rejection",
+      "needsResume": true,
+      "decidedAt": "2026-12-20T01:10:30.982Z"
     },
     {
       "id": "pr-3547-1752b27306f1-fd208ebe120f",
